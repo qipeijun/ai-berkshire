@@ -1,6 +1,644 @@
 {
-  "count": 2377,
+  "count": 2572,
   "reports": [
+    {
+      "title": "巴菲特价值投资买入前 Checklist — 招商银行（600036.SH）",
+      "path": "reports/招商银行/招商银行-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "兴业银行（601166.SH）投研团队最终报告",
+      "path": "reports/兴业银行/最终报告.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist — 兴业银行（601166.SH）",
+      "path": "reports/兴业银行/兴业银行-checklist-20261204.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "兴业银行（601166）风险与管理层评估",
+      "path": "reports/兴业银行/04-风险管理层评估-李录视角.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-04",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "中国银行业格局与兴业银行竞争态势",
+      "path": "reports/兴业银行/03-行业竞争分析-芒格视角.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "兴业银行（601166.SH）财务与估值分析",
+      "path": "reports/兴业银行/02-财务估值分析-巴菲特视角.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-04",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "兴业银行（601166）商业模式与护城河",
+      "path": "reports/兴业银行/01-商业模式分析-段永平视角.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）四大师综合投资研究报告",
+      "path": "reports/招商银行/最终报告.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）四大师综合投资研究报告",
+      "path": "reports/招商银行/招商银行-research-20261203.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）风险评估报告",
+      "path": "reports/招商银行/04-风险管理层评估-李录视角.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-03",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "中国银行业格局与招商银行竞争态势",
+      "path": "reports/招商银行/03-行业竞争分析-芒格视角.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）财务与估值深度分析",
+      "path": "reports/招商银行/02-财务估值分析-巴菲特视角.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-03",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）商业模式、护城河与用户价值分析",
+      "path": "reports/招商银行/01-商业模式分析-段永平视角.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "莱宝高科投资研究报告（四角色团队）",
+      "path": "reports/莱宝高科/最终报告.md",
+      "bucket": "公司",
+      "group": "莱宝高科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "莱宝高科风险与管理层评估（李录视角）",
+      "path": "reports/莱宝高科/04-风险管理层评估-李录视角.md",
+      "bucket": "公司",
+      "group": "莱宝高科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "莱宝高科行业竞争分析（芒格视角）",
+      "path": "reports/莱宝高科/03-行业竞争分析-芒格视角.md",
+      "bucket": "公司",
+      "group": "莱宝高科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "莱宝高科财务估值分析（巴菲特视角）",
+      "path": "reports/莱宝高科/02-财务估值分析-巴菲特视角.md",
+      "bucket": "公司",
+      "group": "莱宝高科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "莱宝高科商业模式分析（段永平视角）",
+      "path": "reports/莱宝高科/01-商业模式分析-段永平视角.md",
+      "bucket": "公司",
+      "group": "莱宝高科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达（NVIDIA, NASDAQ: NVDA）投资研究报告",
+      "path": "reports/英伟达/最终报告-20261202.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达 风险与管理层评估（李录视角）",
+      "path": "reports/英伟达/04-风险管理层评估-李录视角-20261202.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达行业竞争分析——芒格视角（2026-12-02）",
+      "path": "reports/英伟达/03-行业竞争分析-芒格视角-20261202.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达 财务与估值分析（巴菲特视角）",
+      "path": "reports/英伟达/02-财务估值分析-巴菲特视角-20261202.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达商业模式分析（段永平\"好生意\"视角）- 20261202",
+      "path": "reports/英伟达/01-商业模式分析-段永平视角-20261202.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（0700.HK）投研团队综合报告",
+      "path": "reports/腾讯控股_投研团队综合报告_20261202.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "招商银行（600036.SH / 3968.HK）投资研究报告",
+      "path": "reports/招商银行/招商银行-research-20261202.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）投研团队最终报告",
+      "path": "reports/小米/最终报告-20261202.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）投资风险与管理层评估——李录视角",
+      "path": "reports/小米/04-风险管理层评估-李录视角-20261202.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）行业格局与竞争态势分析——芒格视角",
+      "path": "reports/小米/03-行业竞争分析-芒格视角-20261202.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）财务与估值分析——巴菲特视角",
+      "path": "reports/小米/02-财务估值分析-巴菲特视角-20261202.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）商业模式、护城河与用户价值分析",
+      "path": "reports/小米/01-商业模式分析-段永平视角-20261202.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中航光电（002179.SZ）投资研究报告——四角色团队最终报告",
+      "path": "reports/中航光电/最终报告-20261202.md",
+      "bucket": "公司",
+      "group": "中航光电",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中航光电 风险与管理层评估（李录视角）",
+      "path": "reports/中航光电/04-风险管理层评估-李录视角-20261202.md",
+      "bucket": "公司",
+      "group": "中航光电",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中航光电 行业与竞争分析（芒格视角）",
+      "path": "reports/中航光电/03-行业竞争分析-芒格视角-20261202.md",
+      "bucket": "公司",
+      "group": "中航光电",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中航光电 财务与估值分析（巴菲特视角）",
+      "path": "reports/中航光电/02-财务估值分析-巴菲特视角-20261202.md",
+      "bucket": "公司",
+      "group": "中航光电",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中航光电 商业模式分析（段永平视角）",
+      "path": "reports/中航光电/01-商业模式分析-段永平视角-20261202.md",
+      "bucket": "公司",
+      "group": "中航光电",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "台积电（TSMC，2330.TW / TSM）投资研究报告",
+      "path": "reports/台积电/台积电-投资研究报告-20261127.md",
+      "bucket": "公司",
+      "group": "台积电",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）投资论文",
+      "path": "reports/腾讯/腾讯-thesis.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯（00700.HK）投资论文追踪研究报告",
+      "path": "reports/腾讯/腾讯-thesis-tracker-20261105.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）研究报告",
+      "path": "reports/小米/小米研究报告-20261105.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）投资论文",
+      "path": "reports/小米/小米-thesis.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文追踪研究报告",
+      "path": "reports/小米/小米-thesis-tracker-20261105.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）投资论文",
+      "path": "reports/小米-thesis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-11-05",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "招商轮船（601872.SH）研究报告",
+      "path": "reports/招商轮船/招商轮船研究报告-20261029.md",
+      "bucket": "公司",
+      "group": "招商轮船",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "兴业银行（601166）研究报告",
+      "path": "reports/兴业银行/兴业银行研究报告-20261029.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）研究报告",
+      "path": "reports/腾讯/腾讯研究报告-20261027.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股买入前Checklist",
+      "path": "reports/腾讯/巴菲特Checklist-腾讯-20261027.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-10-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（Oracle，NYSE: ORCL）四角色投资研究",
+      "path": "reports/甲骨文/甲骨文-四角色投研报告-20261027.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：甲骨文（Oracle，NYSE: ORCL）",
+      "path": "reports/甲骨文/巴菲特Checklist-甲骨文-20261027.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-10-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：美股七姐妹",
+      "path": "reports/巴菲特Checklist-美股七姐妹-20261027.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-10-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国宠物食品行业与乖宝宠物竞争格局",
+      "path": "reports/乖宝宠物/03-行业与竞争-20261026.md",
+      "bucket": "公司",
+      "group": "乖宝宠物",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-26",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）投资论文漂移检测",
+      "path": "reports/腾讯/腾讯-thesis-drift-20261014.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）研究报告",
+      "path": "reports/微软/微软研究报告-20261012.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-10-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "粤高速A（000429.SZ）投资研究报告",
+      "path": "reports/粤高速/粤高速A投资研究报告_20260929.md",
+      "bucket": "公司",
+      "group": "粤高速",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（ORCL）投资论文漂移检测",
+      "path": "reports/甲骨文/甲骨文-thesis-drift-20260929.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文漂移检测",
+      "path": "reports/微软/微软-thesis-drift-20260929.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（ORCL）研究报告",
+      "path": "reports/甲骨文/甲骨文研究报告-20260928.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）研究报告",
+      "path": "reports/微软/微软研究报告-20260928.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）四大师综合投资研究报告",
+      "path": "reports/微软/微软四大师综合投资研究报告_20260928.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "除了你自己，没人关心你的成本价",
       "path": "reports/公众号-除了你自己没人关心你的成本价-20260928.md",
@@ -233,10 +871,252 @@
       "ticker": ""
     },
     {
+      "title": "超微电脑 (SMCI) 投研团队综合分析报告",
+      "path": "reports/超微电脑/超微电脑投资研究报告_20260922.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "AI服务器行业格局与超微电脑竞争态势分析",
+      "path": "reports/超微电脑/超微电脑-行业格局与竞争态势分析-20260922.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑（SMCI）投资风险与管理层质量评估报告",
+      "path": "reports/超微电脑/SMCI-风险评估与管理层质量-20260922.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑(SMCI) 财务报表分析与估值报告",
+      "path": "reports/超微电脑/SMCI-财务报表分析与估值-20260922.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑(SMCI)商业模式与护城河深度分析",
+      "path": "reports/超微电脑/SMCI-商业模式与护城河分析-20260922.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）研究报告",
+      "path": "reports/腾讯/腾讯研究报告-20260922.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（ORCL）投资风险与管理层质量评估报告",
+      "path": "reports/甲骨文/甲骨文-风险评估-李录视角-20260922.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（ORCL）行业格局与竞争态势分析",
+      "path": "reports/甲骨文/甲骨文-行业竞争格局分析-20260922.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（Oracle, ORCL）财务分析报告",
+      "path": "reports/甲骨文/甲骨文-投资财务分析-20260922.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（Oracle, ORCL）四角色投研综合报告",
+      "path": "reports/甲骨文/甲骨文-四角色投研综合报告-20260922.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（Oracle, ORCL）商业模式与护城河深度分析",
+      "path": "reports/甲骨文/甲骨文-商业模式与护城河分析-20260922.md",
+      "bucket": "公司",
+      "group": "甲骨文",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "快手与 MiniMax：护城河与五年盈利推演",
       "path": "reports/快手与MiniMax-护城河与五年盈利推演-20260922.md",
       "bucket": "专题",
       "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）财务数据、盈利能力与估值分析报告",
+      "path": "reports/微软/微软财务报告-FY2021-FY2025.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资研究报告",
+      "path": "reports/微软/微软投资研究报告_20260922.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资风险与管理层质量评估报告",
+      "path": "reports/微软/微软-风险评估-李录视角-20260922.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）商业模式、护城河与用户价值分析",
+      "path": "reports/微软/微软-商业模式与护城河分析.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "云计算/AI行业格局与微软竞争态势分析",
+      "path": "reports/微软/云计算AI行业格局与微软竞争态势-20260922.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资研究报告",
+      "path": "reports/小米/小米投资研究报告_20260922.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase Global (COIN) 风险评估报告",
+      "path": "reports/Coinbase/Coinbase-风险评估-李录视角-20260922.md",
+      "bucket": "公司",
+      "group": "Coinbase",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase Global (NASDAQ: COIN) 财务分析与估值报告",
+      "path": "reports/Coinbase/Coinbase-财务估值分析-20260922.md",
+      "bucket": "公司",
+      "group": "Coinbase",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase (COIN) 行业格局与竞争态势分析",
+      "path": "reports/Coinbase/Coinbase-行业格局与竞争态势分析-20260922.md",
+      "bucket": "公司",
+      "group": "Coinbase",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase Global (NASDAQ: COIN) 四大师投研综合报告",
+      "path": "reports/Coinbase/Coinbase-四大师投研综合报告-20260922.md",
+      "bucket": "公司",
+      "group": "Coinbase",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase (COIN) 商业模式与护城河深度分析",
+      "path": "reports/Coinbase/Coinbase-COIN-商业分析师-商业模式与护城河分析-20260922.md",
+      "bucket": "公司",
+      "group": "Coinbase",
       "series": "",
       "type": "研究",
       "date": "2026-09-22",
@@ -288,12 +1168,34 @@
       "ticker": ""
     },
     {
+      "title": "腾讯（00700.HK）投资论文追踪研究报告",
+      "path": "reports/腾讯/腾讯-thesis-tracker-20260920.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "曾鸣最新访谈：现在连浏览器都还没出现，模型公司不是终局赢家",
       "path": "reports/曾鸣/曾鸣-公众号-20260920.md",
       "bucket": "大师研究",
       "group": "曾鸣",
       "series": "",
       "type": "公众号",
+      "date": "2026-09-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文追踪研究报告",
+      "path": "reports/小米/小米-thesis-tracker-20260920.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
       "date": "2026-09-20",
       "date_source": "文件名",
       "ticker": ""
@@ -387,24 +1289,90 @@
       "ticker": ""
     },
     {
-      "title": "数据核查与适用边界",
-      "path": "reports/跨市场确定性筛选-20260907/audit-notes.md",
-      "bucket": "公司",
-      "group": "跨市场确定性筛选-20260907",
+      "title": "比亚迪（002594.SZ / 1211.HK）投资研究报告",
+      "path": "reports/比亚迪投资研究报告.md",
+      "bucket": "专题",
+      "group": "综合与横评",
       "series": "",
-      "type": "筛选",
-      "date": "2026-09-07",
+      "type": "研究",
+      "date": "2026-09-11",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594.SZ / 01211.HK）研究报告",
+      "path": "reports/比亚迪/比亚迪研究报告-20260911.md",
+      "bucket": "公司",
+      "group": "比亚迪",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-11",
       "date_source": "文件名",
       "ticker": ""
     },
     {
-      "title": "跨市场优质股票筛选研究报告",
-      "path": "reports/跨市场确定性-funnel-20260907.md",
+      "title": "乖宝宠物、中宠股份研究报告",
+      "path": "reports/巴菲特Checklist-乖宝宠物_中宠股份-20260911.md",
       "bucket": "专题",
       "group": "综合与横评",
       "series": "",
-      "type": "筛选",
-      "date": "2026-09-07",
+      "type": "底稿",
+      "date": "2026-09-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "乖宝宠物（301498.SZ）研究报告",
+      "path": "reports/乖宝宠物/乖宝宠物研究报告-20260911.md",
+      "bucket": "公司",
+      "group": "乖宝宠物",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594.SZ）竞争格局、管理层与行业数据报告",
+      "path": "reports/byd-competitive-analysis-2025.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-11",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯（00700.HK）投资论文追踪",
+      "path": "reports/腾讯/腾讯-thesis-tracker-20260909.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯（00700.HK）新闻脉搏：近十四天下跌归因",
+      "path": "reports/腾讯/腾讯-news-20260909.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）新闻脉搏报告",
+      "path": "reports/小米/小米-news-20260908.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-08",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -442,78 +1410,12 @@
       "ticker": ""
     },
     {
-      "title": "贵州茅台现金流质量检查",
-      "path": "reports/持仓现金流质量检查-20260907/茅台.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
+      "title": "算力行业研究报告",
+      "path": "reports/算力-funnel-20260907.md",
+      "bucket": "专题",
+      "group": "综合与横评",
       "series": "",
-      "type": "研究",
-      "date": "2026-09-07",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "腾讯与拼多多：利润的现金含量研究",
-      "path": "reports/持仓现金流质量检查-20260907/腾讯与拼多多.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "",
-      "type": "研究",
-      "date": "2026-09-07",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "泡泡玛特与MiniMax现金流质量检查",
-      "path": "reports/持仓现金流质量检查-20260907/泡泡玛特与MiniMax.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "",
-      "type": "研究",
-      "date": "2026-09-07",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "本轮证据索引",
-      "path": "reports/持仓现金流质量检查-20260907/泡泡MiniMax证据/来源索引.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "泡泡MiniMax证据",
-      "type": "研究",
-      "date": "2026-09-07",
-      "date_source": "正文",
-      "ticker": ""
-    },
-    {
-      "title": "核验说明",
-      "path": "reports/持仓现金流质量检查-20260907/核验说明.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "",
-      "type": "底稿",
-      "date": "2026-09-07",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "实盘持仓与茅台现金流质量研究报告",
-      "path": "reports/持仓现金流质量检查-20260907/持仓与茅台现金流质量研究报告-20260907.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "",
-      "type": "研究",
-      "date": "2026-09-07",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "快手与美团现金流质量检查",
-      "path": "reports/持仓现金流质量检查-20260907/快手与美团.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "",
-      "type": "研究",
+      "type": "筛选",
       "date": "2026-09-07",
       "date_source": "文件名",
       "ticker": ""
@@ -1894,6 +2796,17 @@
       "ticker": ""
     },
     {
+      "title": "OpenAI / 前沿基础模型平台漏斗筛选",
+      "path": "reports/OpenAI-funnel-20260904.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-09-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "曾鸣最新访谈原文整理：2026，像极了1995",
       "path": "reports/曾鸣/曾鸣-张小珺访谈-原文整理-20260903.md",
       "bucket": "大师研究",
@@ -1916,6 +2829,17 @@
       "ticker": ""
     },
     {
+      "title": "小米集团-W（01810.HK）新闻脉搏报告",
+      "path": "reports/小米/小米-news-20260903.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "九公司凯利赔率横评：上行、下行与仓位框架",
       "path": "reports/9公司凯利赔率横评-上行下行与仓位框架-20260903.md",
       "bucket": "专题",
@@ -1923,6 +2847,17 @@
       "series": "",
       "type": "横评对比",
       "date": "2026-09-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "甲骨文（ORCL）研究报告",
+      "path": "reports/甲骨文研究报告-20260901.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-01",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -1971,6 +2906,39 @@
       "ticker": ""
     },
     {
+      "title": "短剧行业漏斗筛选：流量是真的，好股票很少",
+      "path": "reports/短剧-funnel-20260831.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-08-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：苏泊尔、格力电器、双汇发展、凌霄泵业",
+      "path": "reports/巴菲特Checklist-苏泊尔_格力电器_双汇发展_凌霄泵业-20260831.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：苏泊尔",
+      "path": "reports/巴菲特Checklist-苏泊尔-20260831.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "美团这27亿利润，有35亿不是主业赚的",
       "path": "reports/美团/美团-公众号-2026Q2扭亏成色-20260829.md",
       "bucket": "公司",
@@ -2004,6 +2972,17 @@
       "ticker": ""
     },
     {
+      "title": "兴业银行（601166.SH）2026 年半年度财报精读",
+      "path": "reports/兴业银行-earnings-2026H1.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-28",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
       "title": "MiniMax（0100.HK）麦肯锡 7S 组织诊断",
       "path": "reports/MINIMAX/MiniMax-7S组织诊断-20260828.md",
       "bucket": "公司",
@@ -2032,6 +3011,17 @@
       "group": "理想汽车",
       "series": "",
       "type": "财报",
+      "date": "2026-08-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "格力电器（000651.SZ）研究报告",
+      "path": "reports/格力电器/格力电器研究报告-20260827.md",
+      "bucket": "公司",
+      "group": "格力电器",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-27",
       "date_source": "文件名",
       "ticker": ""
@@ -2076,6 +3066,17 @@
       "group": "快手",
       "series": "",
       "type": "研究",
+      "date": "2026-08-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：格力电器、美的集团",
+      "path": "reports/巴菲特Checklist-格力电器_美的集团-20260827.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
       "date": "2026-08-27",
       "date_source": "文件名",
       "ticker": ""
@@ -2142,6 +3143,17 @@
       "group": "拼多多",
       "series": "",
       "type": "底稿",
+      "date": "2026-08-26",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）新闻脉搏报告",
+      "path": "reports/小米/小米-news-20260826.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-26",
       "date_source": "文件名",
       "ticker": ""
@@ -2252,6 +3264,28 @@
       "group": "五粮液",
       "series": "",
       "type": "财报",
+      "date": "2026-08-24",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中信银行（601998.SH / 00998.HK）投资研究报告",
+      "path": "reports/中信银行/中信银行投资研究报告-20260824.md",
+      "bucket": "公司",
+      "group": "中信银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-24",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "上海能源（600508.SH）投资研究报告",
+      "path": "reports/上海能源/上海能源投资研究报告_20260824.md",
+      "bucket": "公司",
+      "group": "上海能源",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-24",
       "date_source": "文件名",
       "ticker": ""
@@ -2521,12 +3555,78 @@
       "ticker": ""
     },
     {
+      "title": "微软（MSFT）投资研究报告",
+      "path": "reports/微软投资研究报告_20260821.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：美股七姐妹",
+      "path": "reports/巴菲特Checklist-美股七姐妹-20260821.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）最近7天股价上涨归因",
+      "path": "reports/小米/小米-news-20260821.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Meta Platforms (META) 商业模式深度分析报告",
+      "path": "reports/meta-business-model-analysis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-21",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet (GOOGL) 所在行业竞争格局分析报告",
+      "path": "reports/alphabet-industry-research-2026.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-21",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
       "title": "快手（1024.HK）2026 Q2 财报深度解读：主业换挡与可灵的赛跑",
       "path": "reports/快手/快手2026Q2财报深度解读-20260820.md",
       "bucket": "公司",
       "group": "快手",
       "series": "",
       "type": "财报",
+      "date": "2026-08-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）投资研究报告",
+      "path": "reports/小米/小米投资研究报告_20260820.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-20",
       "date_source": "文件名",
       "ticker": ""
@@ -2617,6 +3717,50 @@
       "type": "深度系列",
       "date": "2026-08-19",
       "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "金风科技投资研究报告",
+      "path": "reports/Goldwind/金风科技投资研究报告_20260819.md",
+      "bucket": "公司",
+      "group": "金风科技",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-19",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：美股七姐妹",
+      "path": "reports/巴菲特Checklist-美股七姐妹-20260818.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文漂移检测",
+      "path": "reports/小米/小米-thesis-drift-20260818.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）2026Q2 / 2026H1 财报解读",
+      "path": "reports/小米/小米-earnings-2026Q2.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-18",
+      "date_source": "正文",
       "ticker": ""
     },
     {
@@ -2884,6 +4028,17 @@
       "ticker": ""
     },
     {
+      "title": "巴菲特买入前 Checklist：小米集团",
+      "path": "reports/巴菲特Checklist-小米-20260814.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "看懂 DeepSeek Harness：一切皆插件的开源智能体框架",
       "path": "reports/DeepSeek/DeepSeek-Harness-开源框架深度研究-20260814.md",
       "bucket": "公司",
@@ -2928,12 +4083,45 @@
       "ticker": ""
     },
     {
+      "title": "超微电脑（SMCI）投资研究报告",
+      "path": "reports/超微电脑/超微电脑投资研究报告_20260813.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）投研团队综合报告",
+      "path": "reports/腾讯/腾讯投资研究报告-team-20260813.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "腾讯二季报：赚钱能力创新高，自由现金流却转负了",
       "path": "reports/腾讯/腾讯-公众号-20260813.md",
       "bucket": "公司",
       "group": "腾讯",
       "series": "",
       "type": "公众号",
+      "date": "2026-08-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）投资论文漂移检测",
+      "path": "reports/腾讯/腾讯-thesis-drift-20260813.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-13",
       "date_source": "文件名",
       "ticker": ""
@@ -2961,6 +4149,17 @@
       "ticker": ""
     },
     {
+      "title": "巴菲特买入前 Checklist：兴业银行",
+      "path": "reports/巴菲特Checklist-兴业银行-20260813.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "五粮液：5年、10年、20年利润推演 + 护城河与高股息可持续性",
       "path": "reports/五粮液/五粮液-利润推演-护城河-股息深度研究-20260813.md",
       "bucket": "公司",
@@ -2983,6 +4182,94 @@
       "ticker": ""
     },
     {
+      "title": "超微电脑（SMCI）投资论文漂移检测",
+      "path": "reports/超微电脑/超微电脑-thesis-drift-20260812.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑毛利率升至17.5%，但68亿美元现金流缺口更值得看",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑 FY2026 Q4 读者评审报告",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4-读者评审.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑 FY2026 Q4 财报精读：芒格·竞争格局",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4-芒格.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑 FY2026 Q4 财报精读报告",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4-研究底稿.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑（SMCI）FY2026 Q4 生意本质解读",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4-段永平.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑（SMCI）FY2026 Q4 财报风险信号分析",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4-李录.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑 FY2026 Q4 财务质量审计：利润修复很强，现金质量仍需看全年",
+      "path": "reports/超微电脑/超微电脑-earnings-2026Q4-巴菲特.md",
+      "bucket": "公司",
+      "group": "超微电脑",
+      "series": "",
+      "type": "财报",
+      "date": "2026-08-12",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
       "title": "腾讯2026Q2财报精读：经营面全面超预期，但自由现金流上市以来罕见转负",
       "path": "reports/腾讯/腾讯-earnings-2026Q2.md",
       "bucket": "公司",
@@ -2994,12 +4281,45 @@
       "ticker": ""
     },
     {
+      "title": "算力行业漏斗筛选：好公司很多，好价格很少",
+      "path": "reports/算力-funnel-20260812.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-08-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文追踪报告",
+      "path": "reports/小米/小米-thesis-tracker-20260812.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "泡泡玛特深度研究：护城河、生命周期与增长点（2026-08-11）",
       "path": "reports/泡泡玛特/泡泡玛特-深度研究-护城河与生命周期-20260811.md",
       "bucket": "公司",
       "group": "泡泡玛特",
       "series": "",
       "type": "深度系列",
+      "date": "2026-08-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文漂移检测",
+      "path": "reports/微软/微软-thesis-drift-20260811.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-11",
       "date_source": "文件名",
       "ticker": ""
@@ -3016,12 +4336,45 @@
       "ticker": ""
     },
     {
+      "title": "粤高速A（000429.SZ）投资研究报告",
+      "path": "reports/粤高速/粤高速A投资研究报告_20260810.md",
+      "bucket": "公司",
+      "group": "粤高速",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "皖通高速（600012.SH / 00995.HK）投资研究报告",
+      "path": "reports/皖通高速/皖通高速投资研究报告_20260810.md",
+      "bucket": "公司",
+      "group": "皖通高速",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "泡泡玛特（Pop Mart, 09992.HK）2030 年净利润深度研究",
       "path": "reports/泡泡玛特/泡泡玛特-2030净利润深度研究-20260810.md",
       "bucket": "公司",
       "group": "泡泡玛特",
       "series": "",
       "type": "深度系列",
+      "date": "2026-08-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：招商银行、兴业银行",
+      "path": "reports/巴菲特Checklist-招商银行_兴业银行-20260810.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
       "date": "2026-08-10",
       "date_source": "文件名",
       "ticker": ""
@@ -3038,10 +4391,54 @@
       "ticker": ""
     },
     {
+      "title": "兴业银行（601166.SH）研究报告",
+      "path": "reports/兴业银行/兴业银行投资研究报告-20260808.md",
+      "bucket": "公司",
+      "group": "兴业银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-08",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "苹果智能终端生态行业漏斗筛选",
+      "path": "reports/苹果智能终端生态-funnel-20260807.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-08-07",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文追踪报告",
+      "path": "reports/微软/微软-thesis-tracker-20260806.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-06",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "浦发银行（600000.SH）投资研究报告",
       "path": "reports/浦发银行/浦发银行投资研究报告-20260805.md",
       "bucket": "公司",
       "group": "浦发银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文漂移检测",
+      "path": "reports/微软/微软-thesis-drift-20260805.md",
+      "bucket": "公司",
+      "group": "微软",
       "series": "",
       "type": "研究",
       "date": "2026-08-05",
@@ -3056,6 +4453,17 @@
       "series": "",
       "type": "筛选",
       "date": "2026-08-04",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特Checklist：中国核电 & 东方电气",
+      "path": "reports/巴菲特Checklist-中国核电与东方电气.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-08-03",
       "date_source": "正文",
       "ticker": ""
     },
@@ -3154,6 +4562,17 @@
       "group": "阿里巴巴",
       "series": "《看懂阿里巴巴》-20260801",
       "type": "深度系列",
+      "date": "2026-08-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "金山办公（688111.SH）投研团队综合研究报告",
+      "path": "reports/金山办公投资研究报告_20260801.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
       "date": "2026-08-01",
       "date_source": "文件名",
       "ticker": ""
@@ -3302,6 +4721,61 @@
       "ticker": ""
     },
     {
+      "title": "微软（MSFT）投资论文追踪报告",
+      "path": "reports/微软/微软-thesis-tracker-20260801.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文追踪报告（重跑核验版）",
+      "path": "reports/微软/微软-thesis-tracker-20260801-rerun.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase Global（NASDAQ: COIN）投资论文",
+      "path": "reports/Coinbase-thesis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-01",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "Coinbase Global（NASDAQ: COIN）投资论文",
+      "path": "reports/Coinbase-thesis-baseline.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-08-01",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "AI 应用行业漏斗筛选报告",
+      "path": "reports/AI应用-funnel-20260801.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-08-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "\"一年瓦解CUDA\"？3.4万字纪要和代码，我都查了一遍",
       "path": "reports/AI产业研究/公众号-梁文锋CUDA护城河核查-20260801.md",
       "bucket": "专题",
@@ -3313,6 +4787,50 @@
       "ticker": ""
     },
     {
+      "title": "小米集团（1810.HK）新闻脉搏报告",
+      "path": "reports/小米/小米-news-20260731.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "宇树科技 Pre-IPO 投资研究报告",
+      "path": "reports/宇树科技/宇树科技-private-20260731.md",
+      "bucket": "公司",
+      "group": "宇树科技",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "亚马逊（Amazon.com, Inc.，NASDAQ: AMZN）投资研究报告",
+      "path": "reports/亚马逊/亚马逊投资研究报告_20260731.md",
+      "bucket": "公司",
+      "group": "亚马逊",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "亚马逊商业模式与护城河研究草稿",
+      "path": "reports/亚马逊/亚马逊_商业模式与护城河研究草稿_20260731.md",
+      "bucket": "公司",
+      "group": "亚马逊",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "MiniMax（稀宇科技，00100.HK）投资研究报告",
       "path": "reports/MINIMAX/MiniMax投资研究报告_20260731.md",
       "bucket": "公司",
@@ -3320,6 +4838,61 @@
       "series": "",
       "type": "研究",
       "date": "2026-07-31",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文追踪",
+      "path": "reports/微软/微软-thesis.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-30",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文漂移检测",
+      "path": "reports/微软/微软-thesis-drift-20260730.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）FY2026 Q4 财报精读",
+      "path": "reports/微软/微软-earnings-FY2026Q4.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "财报",
+      "date": "2026-07-30",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist — Meta Platforms (META)",
+      "path": "reports/巴菲特Checklist-Meta-20260730.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist：Meta Platforms（复核版）",
+      "path": "reports/巴菲特Checklist-Meta-20260730-复核版.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-30",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -3401,6 +4974,182 @@
       "ticker": ""
     },
     {
+      "title": "Meta Platforms (NASDAQ: META) 买入前 Checklist",
+      "path": "reports/Meta/巴菲特Checklist-Meta-20260730.md",
+      "bucket": "公司",
+      "group": "Meta",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-30",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Meta Platforms (META) 投资论文",
+      "path": "reports/Meta/Meta-thesis.md",
+      "bucket": "公司",
+      "group": "Meta",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-30",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：华夏纳斯达克100ETF（513300）",
+      "path": "reports/巴菲特Checklist-华夏纳斯达克100ETF-513300-20260729.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文追踪报告",
+      "path": "reports/小米/小米-thesis-tracker-20260729.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-29",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（0700.HK / TCEHY）风险评估报告",
+      "path": "reports/腾讯控股_风险评估报告_20260728.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股 (0700.HK / TCEHY) — 巴菲特视角财务分析报告",
+      "path": "reports/腾讯控股_财务分析报告_20260728.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股 (0700.HK / TCEHY) 投研团队综合报告",
+      "path": "reports/腾讯控股_投研团队综合报告_20260728.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯 ADR（TCEHY）投资研究报告",
+      "path": "reports/腾讯/腾讯ADR投资研究报告-20260728.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）投资论文追踪",
+      "path": "reports/腾讯/腾讯-thesis-tracker-20260728.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist：台积电",
+      "path": "reports/巴菲特Checklist-台积电-20260728.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股行业格局与竞争态势深度分析",
+      "path": "reports/tencent-industry-landscape-2026.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "台积电（TSM / 2330.TW）投资论文追踪",
+      "path": "reports/TSMC-台积电-thesis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-28",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "长飞光纤光缆股份有限公司（长飞光纤，601869.SH / 06869.HK）投资研究报告",
+      "path": "reports/长飞光纤/长飞光纤投资研究报告_20260727.md",
+      "bucket": "公司",
+      "group": "长飞光纤",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist：MiniMax（0100.HK）",
+      "path": "reports/巴菲特Checklist-MiniMax-20260727.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文追踪报告",
+      "path": "reports/小米/小米-thesis-tracker-20260727.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（1810.HK）新闻脉搏报告",
+      "path": "reports/小米/小米-news-20260727.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-27",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "存储涨价周期研究:高价还能维持几年,现在还值得投资吗",
       "path": "reports/存储行业/存储涨价周期研究-还能维持几年高价-20260727.md",
       "bucket": "专题",
@@ -3442,6 +5191,17 @@
       "type": "公众号",
       "date": "2026-07-25",
       "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "超微电脑（Super Micro Computer，SMCI）投资论文追踪",
+      "path": "reports/超微电脑-thesis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-22",
+      "date_source": "正文",
       "ticker": ""
     },
     {
@@ -3621,10 +5381,120 @@
       "ticker": ""
     },
     {
+      "title": "比亚迪（002594.SZ）投资论文追踪报告",
+      "path": "reports/比亚迪/比亚迪-投资论文追踪-20260715.md",
+      "bucket": "公司",
+      "group": "比亚迪",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594）四大师综合分析报告",
+      "path": "reports/比亚迪-四大师综合分析-20260715.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "SK 海力士行业格局与竞争态势深度分析",
+      "path": "reports/sk-hynix-industry-competitive-analysis-20260715.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "SK 海力士（SK Hynix）商业模式与护城河深度分析",
+      "path": "reports/sk-hynix-business-moat-analysis-2026-07.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "SK 海力士（000660.KS）深度财务与估值分析",
+      "path": "reports/SK海力士财务估值分析-20260715.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "估值仓位",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "SK 海力士（000660.KS）研究报告",
+      "path": "reports/SK海力士研究报告-20260715.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "SK 海力士（000660.KS）风险评估与管理层研判",
+      "path": "reports/SK海力士/风险评估与管理层研判-20260715.md",
+      "bucket": "公司",
+      "group": "SK海力士",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist — IBM",
+      "path": "reports/IBM/巴菲特Checklist-IBM.md",
+      "bucket": "公司",
+      "group": "IBM",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-15",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "IBM 新闻脉搏：异动归因报告",
+      "path": "reports/IBM/IBM-news-20260715.md",
+      "bucket": "公司",
+      "group": "IBM",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "BNP Paribas — Income Investment",
       "path": "reports/BNP-Paribas-income-investment-20260715.md",
       "bucket": "专题",
       "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-15",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "510880 华泰柏瑞上证红利ETF 四大师视角综合分析",
+      "path": "reports/510880红利ETF/510880四大师综合分析-20260715.md",
+      "bucket": "公司",
+      "group": "510880红利ETF",
       "series": "",
       "type": "研究",
       "date": "2026-07-15",
@@ -3841,6 +5711,17 @@
       "ticker": ""
     },
     {
+      "title": "比亚迪（002594.SZ / 1211.HK）巴菲特价值投资买入前 Checklist",
+      "path": "reports/比亚迪巴菲特Checklist-20260714.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "930 倍市销率，与 2027 年 1 月的大考",
       "path": "reports/智谱/《看懂智谱AI》-20260714/04-终章-930倍市销率与2027年1月的大考.md",
       "bucket": "公司",
@@ -3896,6 +5777,17 @@
       "ticker": ""
     },
     {
+      "title": "美团（3690.HK）巴菲特买入前 Checklist",
+      "path": "reports/巴菲特Checklist-美团-20260714.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "MiniMax（稀宇科技）：模型到底什么水平，护城河到底是什么",
       "path": "reports/MINIMAX/MiniMax-模型水平与护城河-20260714.md",
       "bucket": "公司",
@@ -3914,6 +5806,50 @@
       "series": "",
       "type": "公众号",
       "date": "2026-07-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "510880 华泰柏瑞上证红利ETF 投资论文",
+      "path": "reports/510880红利ETF/510880红利ETF-thesis.md",
+      "bucket": "公司",
+      "group": "510880红利ETF",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-14",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "510880 华泰柏瑞上证红利ETF 投资论文追踪报告",
+      "path": "reports/510880红利ETF/510880红利ETF-thesis-tracker-20260714.md",
+      "bucket": "公司",
+      "group": "510880红利ETF",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "粤高速 A（000429）巴菲特价值投资买入前 Checklist",
+      "path": "reports/000429_粤高速_巴菲特Checklist_20260714.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-14",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "韦尔股份（603501）深度研究报告",
+      "path": "reports/韦尔股份/韦尔股份-深度研究-20260713.md",
+      "bucket": "公司",
+      "group": "韦尔股份",
+      "series": "",
+      "type": "深度系列",
+      "date": "2026-07-13",
       "date_source": "文件名",
       "ticker": ""
     },
@@ -3940,6 +5876,17 @@
       "ticker": ""
     },
     {
+      "title": "赛力斯（601127）新闻脉搏：异动归因报告",
+      "path": "reports/赛力斯/赛力斯-news-20260713.md",
+      "bucket": "公司",
+      "group": "赛力斯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "《看懂蚂蚁数科》系列说明",
       "path": "reports/蚂蚁数科/《看懂蚂蚁数科》/00-系列说明.md",
       "bucket": "公司",
@@ -3951,6 +5898,28 @@
       "ticker": ""
     },
     {
+      "title": "苹果（Apple Inc. / NASDAQ: AAPL）投资研究报告",
+      "path": "reports/苹果/苹果投资研究报告_20260713.md",
+      "bucket": "公司",
+      "group": "苹果",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达（NVIDIA / NVDA）投资研究报告",
+      "path": "reports/英伟达/英伟达投资研究报告_20260713.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "腾讯音乐：利润涨25%，股价跌68%",
       "path": "reports/腾讯音乐/公众号三篇/01-利润涨25%股价跌68%.md",
       "bucket": "公司",
@@ -3959,6 +5928,17 @@
       "type": "公众号",
       "date": "2026-07-13",
       "date_source": "git",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（00700.HK）投资论文追踪报告",
+      "path": "reports/腾讯/腾讯-thesis-tracker-20260713.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
       "ticker": ""
     },
     {
@@ -4446,6 +6426,17 @@
       "ticker": ""
     },
     {
+      "title": "比亚迪（002594.SZ）投资论文漂移检测",
+      "path": "reports/比亚迪/比亚迪-thesis-drift-20260713.md",
+      "bucket": "公司",
+      "group": "比亚迪",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "亏了50亿之后的第一次盈利",
       "path": "reports/晶泰科技/《看懂晶泰科技》/04-风险与判断-亏了50亿之后的第一次盈利.md",
       "bucket": "公司",
@@ -4523,6 +6514,28 @@
       "ticker": ""
     },
     {
+      "title": "招商银行（600036.SH）投资论文",
+      "path": "reports/招商银行-thesis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文漂移检测",
+      "path": "reports/微软/微软-thesis-drift-20260713.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "风险与长期判断",
       "path": "reports/平安集团/《看懂平安集团》/04-风险与长期判断.md",
       "bucket": "公司",
@@ -4531,6 +6544,39 @@
       "type": "深度系列",
       "date": "2026-07-13",
       "date_source": "git",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特买入前 Checklist：四公司横向对比",
+      "path": "reports/巴菲特清单-四公司对比-20260713.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特 Checklist：生益科技、天孚通信、深南电路",
+      "path": "reports/巴菲特Checklist-生益科技_天孚通信_深南电路-20260713.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "底稿",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团（01810.HK）投资论文追踪报告",
+      "path": "reports/小米/小米-thesis-tracker-20260713.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
       "ticker": ""
     },
     {
@@ -4564,6 +6610,28 @@
       "type": "研究",
       "date": "2026-07-13",
       "date_source": "git",
+      "ticker": ""
+    },
+    {
+      "title": "北方华创（002371）风险管理分析",
+      "path": "reports/北方华创风险管理分析-20260713.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中航光电（002179）投资研究报告",
+      "path": "reports/中航光电/中航光电-002179-投资研究报告-20260713.md",
+      "bucket": "公司",
+      "group": "中航光电",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-13",
+      "date_source": "文件名",
       "ticker": ""
     },
     {
@@ -4809,6 +6877,28 @@
       "ticker": ""
     },
     {
+      "title": "商业航天 漏斗式价值投资筛选研究",
+      "path": "reports/商业航天-funnel-20260711.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-07-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "META 新闻脉搏：异动归因报告",
+      "path": "reports/Meta/META-news-20260711.md",
+      "bucket": "公司",
+      "group": "Meta",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "MiniMax：不领工资的老板，假装巨亏的财报",
       "path": "reports/MINIMAX/MiniMax-公众号-20260711.md",
       "bucket": "公司",
@@ -4817,6 +6907,17 @@
       "type": "公众号",
       "date": "2026-07-11",
       "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "价值投资筛选 —— 财务数据汇总",
+      "path": "reports/2026-07-11-财务数据筛查汇总.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-11",
+      "date_source": "正文",
       "ticker": ""
     },
     {
@@ -4853,12 +6954,56 @@
       "ticker": ""
     },
     {
+      "title": "比亚迪（002594.SZ）投资论文追踪报告",
+      "path": "reports/比亚迪/比亚迪-投资论文追踪-20260710.md",
+      "bucket": "公司",
+      "group": "比亚迪",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594）投资研究报告",
+      "path": "reports/比亚迪-四大师综合分析-20260710.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594.SZ）投资论文",
+      "path": "reports/比亚迪-thesis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-07-10",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
       "title": "可灵的两个排名：收入第一，技术第四",
       "path": "reports/快手/快手-公众号-20260710.md",
       "bucket": "公司",
       "group": "快手",
       "series": "",
       "type": "公众号",
+      "date": "2026-07-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软（MSFT）投资论文追踪报告",
+      "path": "reports/微软/微软-thesis-tracker-20260710.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
       "date": "2026-07-10",
       "date_source": "文件名",
       "ticker": ""
@@ -4892,6 +7037,17 @@
       "group": "快手",
       "series": "",
       "type": "公众号",
+      "date": "2026-07-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "微软(MSFT)投资研究报告",
+      "path": "reports/微软/微软投资研究报告_20260709.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
       "date": "2026-07-09",
       "date_source": "文件名",
       "ticker": ""
@@ -25379,17 +27535,6 @@
       "ticker": ""
     },
     {
-      "title": "腾讯控股（00700.HK）投资论文",
-      "path": "reports/腾讯/腾讯-thesis.md",
-      "bucket": "公司",
-      "group": "腾讯",
-      "series": "",
-      "type": "研究",
-      "date": "2026-04-09",
-      "date_source": "正文",
-      "ticker": ""
-    },
-    {
       "title": "腾讯控股（0700.HK）管理层纵深研究",
       "path": "reports/腾讯/腾讯-management-20260409.md",
       "bucket": "公司",
@@ -26072,6 +28217,17 @@
       "ticker": ""
     },
     {
+      "title": "微软商业模式、护城河与用户价值分析",
+      "path": "reports/microsoft-business-model-analysis.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2025-08-19",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
       "title": "阿里健康（0241.HK）— 财务估值分析",
       "path": "reports/港股召回池/阿里健康-被排除/02-财务估值分析-巴菲特视角.md",
       "bucket": "筛选池",
@@ -26127,23 +28283,12 @@
       "ticker": ""
     },
     {
-      "title": "table",
-      "path": "reports/持仓现金流质量检查-20260907/茅台证据/table.md",
+      "title": "小米集团（1810.HK）2026Q3 财报精读",
+      "path": "reports/小米/小米-earnings-2026Q3.md",
       "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "茅台证据",
-      "type": "研究",
-      "date": "",
-      "date_source": "缺失",
-      "ticker": ""
-    },
-    {
-      "title": "audit_scope",
-      "path": "reports/持仓现金流质量检查-20260907/快手美团证据/audit_scope.md",
-      "bucket": "公司",
-      "group": "持仓现金流质量检查-20260907",
-      "series": "快手美团证据",
-      "type": "研究",
+      "group": "小米",
+      "series": "",
+      "type": "财报",
       "date": "",
       "date_source": "缺失",
       "ticker": ""
