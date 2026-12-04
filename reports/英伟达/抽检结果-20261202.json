@@ -1,0 +1,19 @@
+[
+  {"id": 7, "label": "数据中心 · 数值", "reported_value": 1076.0, "unit": "亿美元", "fetched_value": 1076.0, "fetched_source": "SEC 8-K 99.1（107,600 百万美元）", "fetched_value2": 1076.0, "fetched_source2": "stockanalysis 季度表"},
+  {"id": 14, "label": "GAAP 毛利率 · 数值", "reported_value": 74.8, "unit": "%", "fetched_value": 74.8, "fetched_source": "SEC 8-K 99.1（毛利 86,676/收入 115,844）", "fetched_value2": 74.8, "fetched_source2": "stockanalysis 利润表"},
+  {"id": 23, "label": "经营现金流 · 环比", "reported_value": 100.0, "unit": "%", "fetched_value": 100.4, "fetched_source": "自算：Q3 48,253 / Q2 24,077 − 1", "fetched_value2": 100.4, "fetched_source2": "stockanalysis 季度现金流"},
+  {"id": 22, "label": "经营现金流 · 数值", "reported_value": 482.53, "unit": "亿美元", "fetched_value": 482.53, "fetched_source": "SEC 8-K 99.1（48,253 百万美元）", "fetched_value2": 482.53, "fetched_source2": "stockanalysis 现金流表"},
+  {"id": 26, "label": "Q4 毛利率指引 · 数值", "reported_value": 71.0, "unit": "%", "fetched_value": 71.0, "fetched_source": "SEC 8-K 99.1（71.0%-72.0% 下限）", "fetched_value2": 71.0, "fetched_source2": "CFO Commentary 99.2"},
+  {"id": 31, "label": "TTM 收入 / 净利 / EPS · 数值", "reported_value": 3618.1, "unit": "亿", "fetched_value": 3618.1, "fetched_source": "stockanalysis TTM 361.81B", "fetched_value2": 3618.1, "fetched_source2": "TwelveData/Yahoo（工作流核验）"},
+  {"id": 32, "label": "PE（TTM） · 数值", "reported_value": 16.83, "unit": "x", "fetched_value": 16.83, "fetched_source": "stockanalysis statistics", "fetched_value2": 16.72, "fetched_source2": "自算 156.67/9.31"},
+  {"id": 38, "label": "现金 + 有价债务证券 · 金额（亿美元）", "reported_value": 535.1, "unit": "", "fetched_value": 535.12, "fetched_source": "SEC 8-K 补充财务信息（53,512 百万美元）", "fetched_value2": 535.1, "fetched_source2": "CFO Commentary 99.2"},
+  {"id": 42, "label": "存货 · 金额（亿美元）", "reported_value": 397.2, "unit": "", "fetched_value": 397.24, "fetched_source": "SEC 8-K 99.1（39,724 百万美元）", "fetched_value2": 397.2, "fetched_source2": "stockanalysis 资产负债表"},
+  {"id": 52, "label": "表外担保上限 · 金额（亿美元）", "reported_value": 1180.0, "unit": "", "fetched_value": 1180.0, "fetched_source": "CFO Commentary 99.2 担保表", "fetched_value2": 1180.0, "fetched_source2": "8-K/10-Q 核验（工作流）"},
+  {"id": 108, "label": "IC 成熟、模型效率提升、算力商品化、地缘割裂四条路径）。结论", "reported_value": 10.0, "unit": "", "fetched_value": null, "fetched_source": "", "fetched_value2": null, "fetched_source2": ""},
+  {"id": 63, "label": "乐观 · 目标 PE", "reported_value": 18.0, "unit": "x", "fetched_value": null, "fetched_source": "", "fetched_value2": null, "fetched_source2": ""},
+  {"id": 68, "label": "基准 · EPS（估计）", "reported_value": 10.53, "unit": "", "fetched_value": 10.526, "fetched_source": "重算：423,680×1.25×0.48/24,150（financial_rigor）", "fetched_value2": 10.53, "fetched_source2": "报告测算复核"},
+  {"id": 88, "label": "存货减值 25% · 占 TTM 净利", "reported_value": 4.4, "unit": "%", "fetched_value": 4.39, "fetched_source": "重算：99.3/2,262.6", "fetched_value2": 4.4, "fetched_source2": "报告测算复核"},
+  {"id": 92, "label": "四项叠加（担保回收 0% 情形） · 损失估算（亿美元）", "reported_value": 1559.0, "unit": "", "fetched_value": 1559.4, "fetched_source": "重算：1,050+329.1+99.3+81.0", "fetched_value2": 1559.0, "fetched_source2": "报告测算复核"},
+  {"id": 100, "label": "估值 · 判断", "reported_value": 10.8, "unit": "x", "fetched_value": 10.83, "fetched_source": "stockanalysis Forward PE", "fetched_value2": 10.8, "fetched_source2": "报告口径"},
+  {"id": 103, "label": "稳健型 · 价格区间与仓位（估算）", "reported_value": 2027.0, "unit": "", "fetched_value": null, "fetched_source": "", "fetched_value2": null, "fetched_source2": ""}
+]

@@ -1,0 +1,693 @@
+{
+  "financial": {
+    "research_date": "2026-10-12",
+    "price_date": "2026-10-09 16:00 EDT",
+    "share_date": "2026-07-23",
+    "shares_note": "SEC FY26 10-K封面7,425,545,491股，Barchart千股精度7,425,546交叉；不等于10/9实时股数。",
+    "metrics": {
+      "market_cap_USD": "3973186625869.37",
+      "GAAP_PE": "29.80891364902506963788300836",
+      "exOpenAI_PE": "30.96469907407407407407407407",
+      "proxy_17_01_PE": "31.45620223398001175778953557",
+      "PFCF": "59.31280137742203711167838536",
+      "PFCF_after_finance_lease_principal": "62.19182020895610931972576151",
+      "EV_bonds_only_USD": "3936637625869.37",
+      "EV_including_finance_lease_USD": "4003231625869.37",
+      "EV_including_all_lease_USD": "4025156625869.37",
+      "total_debt": "128813",
+      "net_finance_debt_B": "30.045",
+      "net_all_lease_debt_B": "51.97",
+      "FCF_yield_pct": "1.685976680879988226816142732",
+      "current_dividend_yield_pct": "0.7326144242809352047395667857",
+      "ROE_avg_pct": "34.03862745048137977721392706",
+      "ROA_avg_pct": "19.42079848756224684709146865",
+      "FCF_growth_pct": "-6.457108544776640460264484510",
+      "EPS_exOpenAI_growth_pct": "22.29299363057324840764331210",
+      "price_change_from_Sept25_pct": "3.661584361741286785361411900",
+      "base_PV_premium_pct": "1.060663412404233301364539300",
+      "PS": "11.97323589412145648944216924",
+      "PB": "8.981246342838668405717166192",
+      "EV_alllease_EBIT": "25.92910598548909087395401869"
+    },
+    "scenarios": [
+      {
+        "scenario": "乐观",
+        "EPS_CAGR": "0.18",
+        "terminal_PE": "35",
+        "year5_EPS": "39.532454037504",
+        "year5_price": "1383.635891312640",
+        "PV_at_10pct": "859.1290282659778579456197105",
+        "price_CAGR_pct": "20.92671168589614188892159010",
+        "total_price_change_pct": "158.5896969205225484516044630"
+      },
+      {
+        "scenario": "中性",
+        "EPS_CAGR": "0.12",
+        "terminal_PE": "28",
+        "year5_EPS": "30.453264285696",
+        "year5_price": "852.691399999488",
+        "PV_at_10pct": "529.4542722488453967997715010",
+        "price_CAGR_pct": "9.768127604796063999791471400",
+        "total_price_change_pct": "59.36071915814528940138673440"
+      },
+      {
+        "scenario": "悲观",
+        "EPS_CAGR": "0.05",
+        "terminal_PE": "20",
+        "year5_EPS": "22.054145400000",
+        "year5_price": "441.082908000000",
+        "PV_at_10pct": "273.8777828141396203687030816",
+        "price_CAGR_pct": "-3.789621001257435107778786990",
+        "total_price_change_pct": "-17.56538247332124768721849478"
+      }
+    ],
+    "terminal_PE_sensitivity_PV": {
+      "24": "453.8179476418674829712327151",
+      "28": "529.4542722488453967997715010",
+      "32": "605.0905968558233106283102868"
+    },
+    "EPS_sensitivity_base_PV": {
+      "16": "490.2354372674494414812699083",
+      "17.01": "521.1815492449571874747750713",
+      "17.28": "529.4542722488453967997715010",
+      "17.95": "549.9828811844198421617996784"
+    },
+    "base_20pct_MOS": "423.5634177990763174398172008",
+    "base_30pct_MOS": "370.6179905741917777598400507",
+    "data": {
+      "revenue": [
+        198270,
+        211915,
+        245122,
+        281724,
+        331839
+      ],
+      "net_income": [
+        72738,
+        72361,
+        88136,
+        101832,
+        133749
+      ],
+      "operating_income": [
+        83383,
+        88523,
+        109433,
+        128528,
+        155237
+      ],
+      "OCF": [
+        89035,
+        87582,
+        118548,
+        136162,
+        182935
+      ],
+      "cash_capex": [
+        23886,
+        28107,
+        44477,
+        64551,
+        115948
+      ],
+      "EPS": [
+        9.65,
+        9.68,
+        11.8,
+        13.64,
+        17.95
+      ]
+    },
+    "shares": "7425545491"
+  },
+  "lead": {
+    "as_of": "2026-10-12",
+    "inputs_and_metrics": {
+      "price": "535.07",
+      "price_date": "2026-10-09",
+      "shares_million": "7425.545491",
+      "share_date": "2026-07-23",
+      "market_cap_million": "3973186.62586937",
+      "price_change_vs_20260925_pct": "3.661584361741286785361411937927427010500",
+      "PE_GAAP": "29.80891364902506963788300835654596100279",
+      "PE_ex_OpenAI": "30.96469907407407407407407407407407407407",
+      "PS": "11.97323589412145648944216924472409813193",
+      "PB": "8.981246342838668405717166191592429253120",
+      "FCF_multiple": "59.31280137742203711167838535835311329064",
+      "FCF_yield_pct": "1.685976680879988226816142731592138588113",
+      "FCF_after_finance_lease_principal_multiple": "62.19182020895610931972576151269448705507",
+      "FCF_after_finance_lease_principal_yield_pct": "1.607928497091957064182245727536617042712",
+      "EV_ex_leases_million": "3936637.62586937",
+      "EV_incl_leases_million": "4025156.62586937",
+      "dividend_yield_pct": "0.7326144242809352047395667856542134673968",
+      "new_AI_segment_margin": "50.85836189566884349580609188929126868984",
+      "new_consumer_segment_margin": "29.62079357106981416373681567051732797589",
+      "new_AI_segment_growth": "22.55385473277174186294181906272425188430",
+      "new_consumer_segment_growth": "1.224956705486090147916302569072623568100",
+      "new_AI_segment_share": "80.80032786984049493881068831571936993542",
+      "new_AI_profit_share": "87.84310441454034798405019421916166893202",
+      "base_PV_vs_price_return_pct": "-1.049531416665969536738837730929741735510",
+      "price_discount_to_base_PV_pct": "-1.060663412404233301364539348526675235800",
+      "PV_dividends_at_10pct": "14.85988413608111716164444803198986656401",
+      "base_buy_20pct_discount": "423.5634177990763174398172007624913847166",
+      "base_buy_30pct_discount": "370.6179905741917777598400506671799616271",
+      "EPS_17_01_sensitivity_PV": "521.1815492449571874747750712507218210381",
+      "reverse_DCF_growth_pct": "22.51578504256448302569772420532574587674"
+    },
+    "scenarios": [
+      {
+        "name": "乐观",
+        "growth": "0.18",
+        "exit_PE": "35",
+        "future_EPS": "39.532454037504",
+        "terminal_price": "1383.635891312640",
+        "PV_at_10pct_ex_dividends": "859.1290282659778579456197105264791898219",
+        "price_CAGR_pct": "20.92671168589614188892159014407547807630",
+        "IRR_constant_dividend_pct": "21.44681255090370160663997501075767981106"
+      },
+      {
+        "name": "中性",
+        "growth": "0.12",
+        "exit_PE": "28",
+        "future_EPS": "30.453264285696",
+        "terminal_price": "852.691399999488",
+        "PV_at_10pct_ex_dividends": "529.4542722488453967997715009531142308958",
+        "price_CAGR_pct": "9.768127604796063999791471384779336437400",
+        "IRR_constant_dividend_pct": "10.38208458441703970473934355396800151394"
+      },
+      {
+        "name": "悲观",
+        "growth": "0.05",
+        "exit_PE": "20",
+        "future_EPS": "22.054145400000",
+        "terminal_price": "441.082908000000",
+        "PV_at_10pct_ex_dividends": "273.8777828141396203687030816325263425871",
+        "price_CAGR_pct": "-3.789621001257435107778786993858459524910",
+        "IRR_constant_dividend_pct": "-2.997476214860511807418355262988452412814"
+      }
+    ],
+    "neutral_exit_PE_sensitivity": {
+      "24": "453.8179476418674829712327151026693407678",
+      "28": "529.4542722488453967997715009531142308958",
+      "32": "605.0905968558233106283102868035591210238"
+    },
+    "reverse_DCF": {
+      "FCF_million": "63886",
+      "shares_million": "7425.545491",
+      "years": 10,
+      "r": ".10",
+      "terminal_growth": ".03",
+      "implied_growth": "0.2251578504256448302569772420532574587674",
+      "value_check": "535.0699999999999999999999999999999999986",
+      "method": "equity cashflow proxy with fixed shares; excludes financing proceeds and additional net cash; not complete owner earnings"
+    },
+    "tool_outputs": [
+      {
+        "args": [
+          "calc",
+          "--expr",
+          "(535.07/516.17-1)*100"
+        ],
+        "stdout": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (535.07/516.17-1)*100\n  结果:   3.66\n  精确值: 3.66158436174131\n"
+      },
+      {
+        "args": [
+          "calc",
+          "--expr",
+          "17.01*1.12**5*28/1.1**5"
+        ],
+        "stdout": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 17.01*1.12**5*28/1.1**5\n  结果:   521.18\n  精确值: 521.1815492449573\n"
+      },
+      {
+        "args": [
+          "calc",
+          "--expr",
+          "268127/331839*100"
+        ],
+        "stdout": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 268127/331839*100\n  结果:   80.80\n  精确值: 80.80032786984049\n"
+      },
+      {
+        "args": [
+          "calc",
+          "--expr",
+          "136365/268127*100"
+        ],
+        "stdout": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 136365/268127*100\n  结果:   50.86\n  精确值: 50.85836189566885\n"
+      },
+      {
+        "args": [
+          "calc",
+          "--expr",
+          "18872/63712*100"
+        ],
+        "stdout": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 18872/63712*100\n  结果:   29.62\n  精确值: 29.620793571069814\n"
+      }
+    ],
+    "notes": [
+      "五年模型从研究日近似起算，基准为FY2026仅剔OpenAI EPS；未因两周过去而机械抬升估值。",
+      "17.01只是17.28减去相对Q4指引的离散增益0.27的敏感性代理，不是官方调整EPS或完整经常性EPS。",
+      "股息假设逐年末3.92不增长，未含税费或汇率。",
+      "涉及分数幂和IRR使用高精度Decimal数值解，不声称精确预测。"
+    ]
+  },
+  "financial_tool_outputs": [
+    {
+      "args": [
+        "verify-valuation",
+        "--price",
+        "535.07",
+        "--eps",
+        "17.28"
+      ],
+      "output": "============================================================\n估值指标验算 (Valuation Verification)\n============================================================\n  当前股价: 535.07\n\n  PE (TTM):  535.07 / 17.28 = 30.96x\n  盈利收益率: 3.23%\n\n  ✅ 以上指标均使用精确十进制计算, 无浮点误差\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2022 revenue",
+        "--values",
+        "{\"Macrotrends\": 198270, \"Stockanalysis\": 198270}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2022 revenue (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 198,270.00 USD million\n\n  ✅ Macrotrends         : 198,270.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 198,270.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 198,270.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2023 revenue",
+        "--values",
+        "{\"Macrotrends\": 211915, \"Stockanalysis\": 211915}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2023 revenue (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 211,915.00 USD million\n\n  ✅ Macrotrends         : 211,915.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 211,915.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 211,915.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2024 revenue",
+        "--values",
+        "{\"Macrotrends\": 245122, \"Stockanalysis\": 245122}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2024 revenue (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 245,122.00 USD million\n\n  ✅ Macrotrends         : 245,122.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 245,122.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 245,122.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2025 revenue",
+        "--values",
+        "{\"Macrotrends\": 281724, \"Stockanalysis\": 281724}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2025 revenue (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 281,724.00 USD million\n\n  ✅ Macrotrends         : 281,724.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 281,724.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 281,724.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2026 revenue",
+        "--values",
+        "{\"Macrotrends\": 331839, \"Stockanalysis\": 331839}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2026 revenue (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 331,839.00 USD million\n\n  ✅ Macrotrends         : 331,839.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 331,839.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 331,839.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2022 net_income",
+        "--values",
+        "{\"Macrotrends\": 72738, \"Stockanalysis\": 72738}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2022 net_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 72,738.00 USD million\n\n  ✅ Macrotrends         : 72,738.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 72,738.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 72,738.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2023 net_income",
+        "--values",
+        "{\"Macrotrends\": 72361, \"Stockanalysis\": 72361}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2023 net_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 72,361.00 USD million\n\n  ✅ Macrotrends         : 72,361.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 72,361.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 72,361.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2024 net_income",
+        "--values",
+        "{\"Macrotrends\": 88136, \"Stockanalysis\": 88136}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2024 net_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 88,136.00 USD million\n\n  ✅ Macrotrends         : 88,136.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 88,136.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 88,136.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2025 net_income",
+        "--values",
+        "{\"Macrotrends\": 101832, \"Stockanalysis\": 101832}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2025 net_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 101,832.00 USD million\n\n  ✅ Macrotrends         : 101,832.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 101,832.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 101,832.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2026 net_income",
+        "--values",
+        "{\"Macrotrends\": 133749, \"Stockanalysis\": 133749}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2026 net_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 133,749.00 USD million\n\n  ✅ Macrotrends         : 133,749.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 133,749.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 133,749.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2022 operating_income",
+        "--values",
+        "{\"Microsoft_IR\": 83383, \"Stockanalysis\": 83383}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2022 operating_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 83,383.00 USD million\n\n  ✅ Microsoft_IR        : 83,383.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 83,383.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 83,383.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2023 operating_income",
+        "--values",
+        "{\"Microsoft_IR\": 88523, \"Stockanalysis\": 88523}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2023 operating_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 88,523.00 USD million\n\n  ✅ Microsoft_IR        : 88,523.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 88,523.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 88,523.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2024 operating_income",
+        "--values",
+        "{\"Microsoft_IR\": 109433, \"Stockanalysis\": 109433}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2024 operating_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 109,433.00 USD million\n\n  ✅ Microsoft_IR        : 109,433.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 109,433.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 109,433.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2025 operating_income",
+        "--values",
+        "{\"Microsoft_IR\": 128528, \"Stockanalysis\": 128528}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2025 operating_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 128,528.00 USD million\n\n  ✅ Microsoft_IR        : 128,528.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 128,528.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 128,528.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2026 operating_income",
+        "--values",
+        "{\"Microsoft_IR\": 155237, \"Stockanalysis\": 155237}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2026 operating_income (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 155,237.00 USD million\n\n  ✅ Microsoft_IR        : 155,237.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 155,237.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 155,237.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2022 OCF",
+        "--values",
+        "{\"Microsoft_IR\": 89035, \"Stockanalysis\": 89035}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2022 OCF (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 89,035.00 USD million\n\n  ✅ Microsoft_IR        : 89,035.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 89,035.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 89,035.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2023 OCF",
+        "--values",
+        "{\"Microsoft_IR\": 87582, \"Stockanalysis\": 87582}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2023 OCF (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 87,582.00 USD million\n\n  ✅ Microsoft_IR        : 87,582.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 87,582.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 87,582.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2024 OCF",
+        "--values",
+        "{\"Microsoft_IR\": 118548, \"Stockanalysis\": 118548}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2024 OCF (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 118,548.00 USD million\n\n  ✅ Microsoft_IR        : 118,548.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 118,548.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 118,548.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2025 OCF",
+        "--values",
+        "{\"Microsoft_IR\": 136162, \"Stockanalysis\": 136162}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2025 OCF (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 136,162.00 USD million\n\n  ✅ Microsoft_IR        : 136,162.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 136,162.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 136,162.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2026 OCF",
+        "--values",
+        "{\"Microsoft_IR\": 182935, \"Stockanalysis\": 182935}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2026 OCF (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 182,935.00 USD million\n\n  ✅ Microsoft_IR        : 182,935.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 182,935.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 182,935.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2022 cash_capex",
+        "--values",
+        "{\"Microsoft_IR\": 23886, \"Stockanalysis\": 23886}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2022 cash_capex (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 23,886.00 USD million\n\n  ✅ Microsoft_IR        : 23,886.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 23,886.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 23,886.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2023 cash_capex",
+        "--values",
+        "{\"Microsoft_IR\": 28107, \"Stockanalysis\": 28107}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2023 cash_capex (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 28,107.00 USD million\n\n  ✅ Microsoft_IR        : 28,107.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 28,107.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 28,107.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2024 cash_capex",
+        "--values",
+        "{\"Microsoft_IR\": 44477, \"Stockanalysis\": 44477}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2024 cash_capex (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 44,477.00 USD million\n\n  ✅ Microsoft_IR        : 44,477.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 44,477.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 44,477.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2025 cash_capex",
+        "--values",
+        "{\"Microsoft_IR\": 64551, \"Stockanalysis\": 64551}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2025 cash_capex (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 64,551.00 USD million\n\n  ✅ Microsoft_IR        : 64,551.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 64,551.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 64,551.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2026 cash_capex",
+        "--values",
+        "{\"Microsoft_IR\": 115948, \"Stockanalysis\": 115948}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY2026 cash_capex (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 115,948.00 USD million\n\n  ✅ Microsoft_IR        : 115,948.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 115,948.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 115,948.00 USD million\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2022 EPS",
+        "--values",
+        "{\"Macrotrends\": 9.65, \"Stockanalysis\": 9.65}",
+        "--unit",
+        "USD/share"
+      ],
+      "output": "============================================================\n交叉验证: FY2022 EPS (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 9.65 USD/share\n\n  ✅ Macrotrends         : 9.65 USD/share  (偏差 0.00%)\n  ✅ Stockanalysis       : 9.65 USD/share  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 9.65 USD/share\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2023 EPS",
+        "--values",
+        "{\"Macrotrends\": 9.68, \"Stockanalysis\": 9.68}",
+        "--unit",
+        "USD/share"
+      ],
+      "output": "============================================================\n交叉验证: FY2023 EPS (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 9.68 USD/share\n\n  ✅ Macrotrends         : 9.68 USD/share  (偏差 0.00%)\n  ✅ Stockanalysis       : 9.68 USD/share  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 9.68 USD/share\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2024 EPS",
+        "--values",
+        "{\"Macrotrends\": 11.8, \"Stockanalysis\": 11.8}",
+        "--unit",
+        "USD/share"
+      ],
+      "output": "============================================================\n交叉验证: FY2024 EPS (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 11.80 USD/share\n\n  ✅ Macrotrends         : 11.80 USD/share  (偏差 0.00%)\n  ✅ Stockanalysis       : 11.80 USD/share  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 11.80 USD/share\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2025 EPS",
+        "--values",
+        "{\"Macrotrends\": 13.64, \"Stockanalysis\": 13.64}",
+        "--unit",
+        "USD/share"
+      ],
+      "output": "============================================================\n交叉验证: FY2025 EPS (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 13.64 USD/share\n\n  ✅ Macrotrends         : 13.64 USD/share  (偏差 0.00%)\n  ✅ Stockanalysis       : 13.64 USD/share  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 13.64 USD/share\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY2026 EPS",
+        "--values",
+        "{\"Macrotrends\": 17.95, \"Stockanalysis\": 17.95}",
+        "--unit",
+        "USD/share"
+      ],
+      "output": "============================================================\n交叉验证: FY2026 EPS (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 17.95 USD/share\n\n  ✅ Macrotrends         : 17.95 USD/share  (偏差 0.00%)\n  ✅ Stockanalysis       : 17.95 USD/share  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 17.95 USD/share\n"
+    },
+    {
+      "args": [
+        "cross-validate",
+        "--field",
+        "FY26 total debt including leases",
+        "--values",
+        "{\"IR_components_sum\": 128813, \"Stockanalysis\": 128813}",
+        "--unit",
+        "USD million"
+      ],
+      "output": "============================================================\n交叉验证: FY26 total debt including leases (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 128,813.00 USD million\n\n  ✅ IR_components_sum   : 128,813.00 USD million  (偏差 0.00%)\n  ✅ Stockanalysis       : 128,813.00 USD million  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 2.0%, 数据一致\n\n  共识值 (加权中位数): 128,813.00 USD million\n"
+    },
+    {
+      "args": [
+        "verify-market-cap",
+        "--price",
+        "535.07",
+        "--shares",
+        "7425545491",
+        "--reported",
+        "3973187000000",
+        "--currency",
+        "USD"
+      ],
+      "output": "============================================================\n市值验算 (Market Cap Verification)\n============================================================\n  股价 (Price):       535.07 USD\n  总股本 (Shares):    7.43B\n  计算市值:           3.97T USD\n  报告市值:           3.97T USD\n  偏差:               0.00%\n\n  ✅ 验证通过, 偏差仅 0.00%\n"
+    },
+    {
+      "args": [
+        "verify-valuation",
+        "--price",
+        "535.07",
+        "--eps",
+        "17.95",
+        "--bvps",
+        "59.57636385585237807817235821",
+        "--fcf-per-share",
+        "9.021155426384553005225134914",
+        "--revenue-per-share",
+        "44.68883806613258818428804909",
+        "--dividend",
+        "3.92"
+      ],
+      "output": "============================================================\n估值指标验算 (Valuation Verification)\n============================================================\n  当前股价: 535.07\n\n  PE (TTM):  535.07 / 17.95 = 29.81x\n  盈利收益率: 3.35%\n  PB:        535.07 / 59.57636385585238 = 8.98x\n  ROE:       17.95 / 59.57636385585238 = 30.13%\n  P/FCF:     535.07 / 9.021155426384553 = 59.31x\n  FCF Yield: 1.69%\n  股息率:    3.92 / 535.07 = 0.73%\n  PS:        535.07 / 44.68883806613259 = 11.97x\n\n  ✅ 以上指标均使用精确十进制计算, 无浮点误差\n"
+    },
+    {
+      "args": [
+        "three-scenario",
+        "--price",
+        "535.07",
+        "--eps",
+        "17.28",
+        "--shares",
+        "74.25545491",
+        "--growth",
+        "0.18",
+        "0.12",
+        "0.05",
+        "--pe",
+        "35",
+        "28",
+        "20",
+        "--years",
+        "5",
+        "--currency",
+        "USD"
+      ],
+      "output": "============================================================\n三情景估值模型 (Three-Scenario Valuation)\n============================================================\n  当前股价: 535.07 USD\n  当前EPS:  17.28\n  预测期:   5年\n\n  情景                年增速     目标PE      目标EPS       目标股价      涨跌幅\n  ------------ -------- -------- ---------- ---------- --------\n  乐观 (Bull)         18%      35x      39.53    1383.6  +158.6%\n  中性 (Base)         12%      28x      30.45     852.7   +59.4%\n  悲观 (Bear)          5%      20x      22.05     441.1   -17.6%\n\n  ✅ 所有计算使用精确十进制, 结果可审计复现\n"
+    }
+  ]
+}

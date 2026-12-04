@@ -1,0 +1,15 @@
+{
+  "extracted": 86,
+  "sampled": 13,
+  "numeric_checked": 10,
+  "financial_facts": 6,
+  "facts_dual_source": 5,
+  "facts_primary_only": 1,
+  "fx_reference_checked": 1,
+  "model_math_checked": 3,
+  "excluded_year": 1,
+  "unverified_share_count": 1,
+  "subjective_threshold_excluded": 1,
+  "overall_release": "CONDITIONAL_NOT_PUBLISH_READY",
+  "note": "工具PASS仅表示已提供数值的偏差合格；不代表被跳过项已通过，更不代表整份报告全部关键数据双源通过。"
+}

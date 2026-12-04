@@ -1,0 +1,354 @@
+{
+  "report": "reports/腾讯/腾讯研究报告-20261027.md",
+  "seed": 20261027,
+  "ratio": 0.15,
+  "all_extracted": 107,
+  "sample_count": 17,
+  "sample": [
+    {
+      "id": 4,
+      "label": "管理层与风险 · 主观评分（满分5）",
+      "reported_value": 3.5,
+      "unit": "",
+      "raw_text": "| 管理层与风险 | 李录 | 3.5 | 有资本配置机制，本轮投入回报需进一步验证 |",
+      "line_number": 20
+    },
+    {
+      "id": 7,
+      "label": "营业收入 · 2024年",
+      "reported_value": 6602.57,
+      "unit": "",
+      "raw_text": "| 营业收入 | 5545.52 | 6090.15 | 6602.57 | 7517.66 |",
+      "line_number": 32,
+      "fetched_value": 6602.57,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 6,
+      "label": "营业收入 · 2023年",
+      "reported_value": 6090.15,
+      "unit": "",
+      "raw_text": "| 营业收入 | 5545.52 | 6090.15 | 6602.57 | 7517.66 |",
+      "line_number": 32,
+      "fetched_value": 6090.15,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 11,
+      "label": "IFRS归母净利润 · 2024年",
+      "reported_value": 1940.73,
+      "unit": "",
+      "raw_text": "| IFRS归母净利润 | 1882.43 | 1152.16 | 1940.73 | 2248.42 |",
+      "line_number": 33,
+      "fetched_value": 1940.73,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 13,
+      "label": "Non-IFRS归母净利润 · 2022年",
+      "reported_value": 1156.49,
+      "unit": "",
+      "raw_text": "| Non-IFRS归母净利润 | 1156.49 | 1576.88 | 2227.03 | 2596.26 |",
+      "line_number": 34,
+      "fetched_value": 1156.49,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 20,
+      "label": "IFRS经营利润 · 2025年",
+      "reported_value": 2415.62,
+      "unit": "",
+      "raw_text": "| IFRS经营利润 | 1108.27 | 1600.74 | 2080.99 | 2415.62 |",
+      "line_number": 35,
+      "fetched_value": 2415.62,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）",
+      "fetched_value2": 2487.67,
+      "fetched_source2": "Yahoo标准化经营利润字段248767百万元，口径未对齐，已在报告标明差异"
+    },
+    {
+      "id": 17,
+      "label": "IFRS经营利润 · 2022年",
+      "reported_value": 1108.27,
+      "unit": "",
+      "raw_text": "| IFRS经营利润 | 1108.27 | 1600.74 | 2080.99 | 2415.62 |",
+      "line_number": 35,
+      "fetched_value": 1108.27,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 25,
+      "label": "经营现金流 · 2022年",
+      "reported_value": 1460.91,
+      "unit": "",
+      "raw_text": "| 经营现金流 | 1460.91 | 2219.62 | 2585.21 | 3030.52 |",
+      "line_number": 37,
+      "fetched_value": 1460.91,
+      "fetched_source": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_cashflow.php?code=700；146091000千元换亿元"
+    },
+    {
+      "id": 30,
+      "label": "公司定义自由现金流（约） · 2023年",
+      "reported_value": 1670.0,
+      "unit": "",
+      "raw_text": "| 公司定义自由现金流（约） | 884 | 1670 | 1553 | 1826 |",
+      "line_number": 38,
+      "fetched_value": 1670,
+      "fetched_source": "https://static.www.tencent.com/uploads/2025/12/22/de2e3dc92e14893f5d7b9d1565845a7f.pdf；FCF图167.0B"
+    },
+    {
+      "id": 53,
+      "label": "金融科技及企业服务 · 收入（人民币亿元，约）",
+      "reported_value": 602.86,
+      "unit": "",
+      "raw_text": "| 金融科技及企业服务 | 602.86 | +9% | 支付、理财及云等，内部经济质量不同 |",
+      "line_number": 69,
+      "fetched_value": 602.86,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/Tencent-Announces-2026-Second-Quarter-Results.pdf（第5页）"
+    },
+    {
+      "id": 54,
+      "label": "其他 · 收入（人民币亿元，约）",
+      "reported_value": 25.2,
+      "unit": "",
+      "raw_text": "| 其他 | 25.20 | — | 不作为核心估值驱动 |",
+      "line_number": 70,
+      "fetched_value": 25.2,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/Tencent-Announces-2026-Second-Quarter-Results.pdf（第5页）"
+    },
+    {
+      "id": 64,
+      "label": "市销率（倍） · 估值或输入",
+      "reported_value": 3.79,
+      "unit": "",
+      "raw_text": "| 市销率（倍） | 3.79 | TTM收入与市值统一币种 |",
+      "line_number": 170,
+      "fetched_value": 3.788704736004217,
+      "fetched_source": "TTM收入788483百万元，官方股本与固定汇率，Decimal重算"
+    },
+    {
+      "id": 71,
+      "label": "乐观 · 五年后每股盈利（港元）",
+      "reported_value": 52.87,
+      "unit": "",
+      "raw_text": "| 乐观 | +12% | 18倍 | 52.87 | 951.66 | +146.29% | +19.75% | +20.41% |",
+      "line_number": 186,
+      "fetched_value": 52.870250496,
+      "fetched_source": "假设EPS30、增长12%，Decimal五次复利，仅验证算术"
+    },
+    {
+      "id": 77,
+      "label": "中性 · 五年后PE",
+      "reported_value": 15.0,
+      "unit": "倍",
+      "raw_text": "| 中性 | +6% | 15倍 | 40.15 | 602.20 | +55.85% | +9.28% | +10.23% |",
+      "line_number": 187
+    },
+    {
+      "id": 94,
+      "label": "10月26日股价 · 原始或主来源",
+      "reported_value": 386.4,
+      "unit": "",
+      "raw_text": "| 10月26日股价 | Stock Analysis 386.40港元 | Investing 386.40港元 | 一致；平台上游供应商未完全独立确认 |",
+      "line_number": 269,
+      "fetched_value": 386.4,
+      "fetched_source": "https://stockanalysis.com/quote/hkg/0700/history/，2026-10-26收盘",
+      "fetched_value2": 386.4,
+      "fetched_source2": "https://www.investing.com/equities/tencent-holdings-hk-historical-data；10/26"
+    },
+    {
+      "id": 104,
+      "label": "股本 · 第二来源/结果",
+      "reported_value": 89.9,
+      "unit": "亿",
+      "raw_text": "| 股本 | 官方10月15日90.926亿股 | 第三方约89.9亿股 | 差异约1.14%，官方近端代理，非当天精确值 |",
+      "line_number": 273,
+      "fetched_value": 89.9,
+      "fetched_source": "https://stockanalysis.com/quote/hkg/0700/statistics/；8.99B，本项只验证第三方原话，不认可其为官方股本"
+    },
+    {
+      "id": 106,
+      "label": "Q2营收与归母利润 · 第二来源/结果",
+      "reported_value": 1.0,
+      "unit": "",
+      "raw_text": "| Q2营收与归母利润 | 官方原表 | 香港01/证券之星数值复核 | 发布渠道复核，不是独立审计 |",
+      "line_number": 274
+    }
+  ],
+  "excluded_nonfacts": [
+    {
+      "id": 4,
+      "label": "管理层与风险 · 主观评分（满分5）",
+      "reported_value": 3.5,
+      "unit": "",
+      "raw_text": "| 管理层与风险 | 李录 | 3.5 | 有资本配置机制，本轮投入回报需进一步验证 |",
+      "line_number": 20,
+      "reason": "风险研究主观评分，不是外部可核实事实"
+    },
+    {
+      "id": 77,
+      "label": "中性 · 五年后PE",
+      "reported_value": 15.0,
+      "unit": "倍",
+      "raw_text": "| 中性 | +6% | 15倍 | 40.15 | 602.20 | +55.85% | +9.28% | +10.23% |",
+      "line_number": 187,
+      "reason": "终值PE为明确模型假设，不是已发生市场事实"
+    },
+    {
+      "id": 106,
+      "label": "Q2营收与归母利润 · 第二来源/结果",
+      "reported_value": 1.0,
+      "unit": "",
+      "raw_text": "| Q2营收与归母利润 | 官方原表 | 香港01/证券之星数值复核 | 发布渠道复核，不是独立审计 |",
+      "line_number": 274,
+      "reason": "解析误报：香港01媒体名称中的01被提取为1，并非财务数字"
+    }
+  ],
+  "verified_results": [
+    {
+      "id": 7,
+      "label": "营业收入 · 2024年",
+      "reported_value": 6602.57,
+      "unit": "",
+      "raw_text": "| 营业收入 | 5545.52 | 6090.15 | 6602.57 | 7517.66 |",
+      "line_number": 32,
+      "fetched_value": 6602.57,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 6,
+      "label": "营业收入 · 2023年",
+      "reported_value": 6090.15,
+      "unit": "",
+      "raw_text": "| 营业收入 | 5545.52 | 6090.15 | 6602.57 | 7517.66 |",
+      "line_number": 32,
+      "fetched_value": 6090.15,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 11,
+      "label": "IFRS归母净利润 · 2024年",
+      "reported_value": 1940.73,
+      "unit": "",
+      "raw_text": "| IFRS归母净利润 | 1882.43 | 1152.16 | 1940.73 | 2248.42 |",
+      "line_number": 33,
+      "fetched_value": 1940.73,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 13,
+      "label": "Non-IFRS归母净利润 · 2022年",
+      "reported_value": 1156.49,
+      "unit": "",
+      "raw_text": "| Non-IFRS归母净利润 | 1156.49 | 1576.88 | 2227.03 | 2596.26 |",
+      "line_number": 34,
+      "fetched_value": 1156.49,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 20,
+      "label": "IFRS经营利润 · 2025年",
+      "reported_value": 2415.62,
+      "unit": "",
+      "raw_text": "| IFRS经营利润 | 1108.27 | 1600.74 | 2080.99 | 2415.62 |",
+      "line_number": 35,
+      "fetched_value": 2415.62,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）",
+      "fetched_value2": 2487.67,
+      "fetched_source2": "Yahoo标准化经营利润字段248767百万元，口径未对齐，已在报告标明差异"
+    },
+    {
+      "id": 17,
+      "label": "IFRS经营利润 · 2022年",
+      "reported_value": 1108.27,
+      "unit": "",
+      "raw_text": "| IFRS经营利润 | 1108.27 | 1600.74 | 2080.99 | 2415.62 |",
+      "line_number": 35,
+      "fetched_value": 1108.27,
+      "fetched_source": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf（本地原始PDF与文本，五年摘要）"
+    },
+    {
+      "id": 25,
+      "label": "经营现金流 · 2022年",
+      "reported_value": 1460.91,
+      "unit": "",
+      "raw_text": "| 经营现金流 | 1460.91 | 2219.62 | 2585.21 | 3030.52 |",
+      "line_number": 37,
+      "fetched_value": 1460.91,
+      "fetched_source": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_cashflow.php?code=700；146091000千元换亿元"
+    },
+    {
+      "id": 30,
+      "label": "公司定义自由现金流（约） · 2023年",
+      "reported_value": 1670.0,
+      "unit": "",
+      "raw_text": "| 公司定义自由现金流（约） | 884 | 1670 | 1553 | 1826 |",
+      "line_number": 38,
+      "fetched_value": 1670,
+      "fetched_source": "https://static.www.tencent.com/uploads/2025/12/22/de2e3dc92e14893f5d7b9d1565845a7f.pdf；FCF图167.0B"
+    },
+    {
+      "id": 53,
+      "label": "金融科技及企业服务 · 收入（人民币亿元，约）",
+      "reported_value": 602.86,
+      "unit": "",
+      "raw_text": "| 金融科技及企业服务 | 602.86 | +9% | 支付、理财及云等，内部经济质量不同 |",
+      "line_number": 69,
+      "fetched_value": 602.86,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/Tencent-Announces-2026-Second-Quarter-Results.pdf（第5页）"
+    },
+    {
+      "id": 54,
+      "label": "其他 · 收入（人民币亿元，约）",
+      "reported_value": 25.2,
+      "unit": "",
+      "raw_text": "| 其他 | 25.20 | — | 不作为核心估值驱动 |",
+      "line_number": 70,
+      "fetched_value": 25.2,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/Tencent-Announces-2026-Second-Quarter-Results.pdf（第5页）"
+    },
+    {
+      "id": 64,
+      "label": "市销率（倍） · 估值或输入",
+      "reported_value": 3.79,
+      "unit": "",
+      "raw_text": "| 市销率（倍） | 3.79 | TTM收入与市值统一币种 |",
+      "line_number": 170,
+      "fetched_value": 3.788704736004217,
+      "fetched_source": "TTM收入788483百万元，官方股本与固定汇率，Decimal重算"
+    },
+    {
+      "id": 71,
+      "label": "乐观 · 五年后每股盈利（港元）",
+      "reported_value": 52.87,
+      "unit": "",
+      "raw_text": "| 乐观 | +12% | 18倍 | 52.87 | 951.66 | +146.29% | +19.75% | +20.41% |",
+      "line_number": 186,
+      "fetched_value": 52.870250496,
+      "fetched_source": "假设EPS30、增长12%，Decimal五次复利，仅验证算术"
+    },
+    {
+      "id": 94,
+      "label": "10月26日股价 · 原始或主来源",
+      "reported_value": 386.4,
+      "unit": "",
+      "raw_text": "| 10月26日股价 | Stock Analysis 386.40港元 | Investing 386.40港元 | 一致；平台上游供应商未完全独立确认 |",
+      "line_number": 269,
+      "fetched_value": 386.4,
+      "fetched_source": "https://stockanalysis.com/quote/hkg/0700/history/，2026-10-26收盘",
+      "fetched_value2": 386.4,
+      "fetched_source2": "https://www.investing.com/equities/tencent-holdings-hk-historical-data；10/26"
+    },
+    {
+      "id": 104,
+      "label": "股本 · 第二来源/结果",
+      "reported_value": 89.9,
+      "unit": "亿",
+      "raw_text": "| 股本 | 官方10月15日90.926亿股 | 第三方约89.9亿股 | 差异约1.14%，官方近端代理，非当天精确值 |",
+      "line_number": 273,
+      "fetched_value": 89.9,
+      "fetched_source": "https://stockanalysis.com/quote/hkg/0700/statistics/；8.99B，本项只验证第三方原话，不认可其为官方股本"
+    }
+  ],
+  "publication_status": "LIMITED_RESEARCH_ONLY",
+  "publication_limitation": "未满足全部关键数据双独立来源；2025经营利润标准化字段存在已披露差异；抽检不验证预测和主观评分"
+}

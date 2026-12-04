@@ -1,0 +1,226 @@
+{
+  "date": "2026-10-27",
+  "report": "reports/腾讯/巴菲特Checklist-腾讯-20261027.md",
+  "seed": 20261027,
+  "extracted_count": 53,
+  "random_sample_count": 8,
+  "random_sample": [
+    {
+      "id": 4,
+      "label": "ROE · 2022年",
+      "reported_value": 24.64,
+      "unit": "%",
+      "raw_text": "| ROE | 29.77% | 24.64% | 15.06% | 21.78% | 21.13% |",
+      "line_number": 43,
+      "fetched_value": 24.644135917627267,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：188243/平均(806299,721391)*100",
+      "fetched_value2": 24.644,
+      "fetched_source2": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_ratio.php?code=700"
+    },
+    {
+      "id": 7,
+      "label": "ROE · 2025年",
+      "reported_value": 21.13,
+      "unit": "%",
+      "raw_text": "| ROE | 29.77% | 24.64% | 15.06% | 21.78% | 21.13% |",
+      "line_number": 43,
+      "fetched_value": 21.134746439817643,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：224842/平均(973548,1154152)*100",
+      "fetched_value2": 21.135,
+      "fetched_source2": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_ratio.php?code=700"
+    },
+    {
+      "id": 10,
+      "label": "营业收入 · 2025年",
+      "reported_value": 13.86,
+      "unit": "%",
+      "raw_text": "| 营业收入 | +9.82% | +8.41% | +13.86% |",
+      "line_number": 51,
+      "fetched_value": 13.859603154529221,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：751766/660257-1，乘100"
+    },
+    {
+      "id": 9,
+      "label": "营业收入 · 2024年",
+      "reported_value": 8.41,
+      "unit": "%",
+      "raw_text": "| 营业收入 | +9.82% | +8.41% | +13.86% |",
+      "line_number": 51,
+      "fetched_value": 8.413914271405465,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：660257/609015-1，乘100"
+    },
+    {
+      "id": 13,
+      "label": "IFRS归母利润 · 2025年",
+      "reported_value": 15.85,
+      "unit": "%",
+      "raw_text": "| IFRS归母利润 | -38.79% | +68.44% | +15.85% |",
+      "line_number": 52,
+      "fetched_value": 15.85434346869477,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：224842/194073-1，乘100"
+    },
+    {
+      "id": 50,
+      "label": "近六个月的重要变化包括",
+      "reported_value": 8.0,
+      "unit": "",
+      "raw_text": "近六个月的重要变化包括：8月公布AI资本开支及现金占用，8月发布Hy4，9月未成年人规则征求意见，10月完成新增票据发行。发债本身不证明财务紧张，也不能推定全用于AI。征求意见稿不能当已生效规则计算盈利损失。[9月征求意见原文](https",
+      "line_number": 104
+    },
+    {
+      "id": 27,
+      "label": "PB（倍） · 本轮数值",
+      "reported_value": 2.62,
+      "unit": "",
+      "raw_text": "| PB（倍） | 2.62 | 未完成可比序列 | 6月底归母权益，不能作清算价值 |",
+      "line_number": 124,
+      "fetched_value": 2.6218637942109564,
+      "fetched_source": "中期官方归母权益、近端官方股本与固定汇率，Decimal复算"
+    },
+    {
+      "id": 39,
+      "label": "中性 · 五年后股价（港元）",
+      "reported_value": 602.2,
+      "unit": "",
+      "raw_text": "| 中性 | +6% | 15 | 602.20 | +56.33% | 394.01 |",
+      "line_number": 137,
+      "fetched_value": 602.20150992,
+      "fetched_source": "模型假设，financial_rigor与Decimal均复算；只验证算术，非预测事实"
+    }
+  ],
+  "excluded_false_positive": [
+    {
+      "id": 50,
+      "label": "近六个月的重要变化包括",
+      "reported_value": 8.0,
+      "unit": "",
+      "raw_text": "近六个月的重要变化包括：8月公布AI资本开支及现金占用，8月发布Hy4，9月未成年人规则征求意见，10月完成新增票据发行。发债本身不证明财务紧张，也不能推定全用于AI。征求意见稿不能当已生效规则计算盈利损失。[9月征求意见原文](https",
+      "line_number": 104,
+      "reason": "日期月份8被误识别为财务值，8月事件已另据官方日期核查"
+    }
+  ],
+  "random_numeric_checks": [
+    {
+      "id": 4,
+      "label": "ROE · 2022年",
+      "reported_value": 24.64,
+      "unit": "%",
+      "raw_text": "| ROE | 29.77% | 24.64% | 15.06% | 21.78% | 21.13% |",
+      "line_number": 43,
+      "fetched_value": 24.644135917627267,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：188243/平均(806299,721391)*100",
+      "fetched_value2": 24.644,
+      "fetched_source2": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_ratio.php?code=700"
+    },
+    {
+      "id": 7,
+      "label": "ROE · 2025年",
+      "reported_value": 21.13,
+      "unit": "%",
+      "raw_text": "| ROE | 29.77% | 24.64% | 15.06% | 21.78% | 21.13% |",
+      "line_number": 43,
+      "fetched_value": 21.134746439817643,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：224842/平均(973548,1154152)*100",
+      "fetched_value2": 21.135,
+      "fetched_source2": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_ratio.php?code=700"
+    },
+    {
+      "id": 10,
+      "label": "营业收入 · 2025年",
+      "reported_value": 13.86,
+      "unit": "%",
+      "raw_text": "| 营业收入 | +9.82% | +8.41% | +13.86% |",
+      "line_number": 51,
+      "fetched_value": 13.859603154529221,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：751766/660257-1，乘100"
+    },
+    {
+      "id": 9,
+      "label": "营业收入 · 2024年",
+      "reported_value": 8.41,
+      "unit": "%",
+      "raw_text": "| 营业收入 | +9.82% | +8.41% | +13.86% |",
+      "line_number": 51,
+      "fetched_value": 8.413914271405465,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：660257/609015-1，乘100"
+    },
+    {
+      "id": 13,
+      "label": "IFRS归母利润 · 2025年",
+      "reported_value": 15.85,
+      "unit": "%",
+      "raw_text": "| IFRS归母利润 | -38.79% | +68.44% | +15.85% |",
+      "line_number": 52,
+      "fetched_value": 15.85434346869477,
+      "fetched_source": "2025年报五年摘要/本地2025-annual.txt第4页：224842/194073-1，乘100"
+    },
+    {
+      "id": 27,
+      "label": "PB（倍） · 本轮数值",
+      "reported_value": 2.62,
+      "unit": "",
+      "raw_text": "| PB（倍） | 2.62 | 未完成可比序列 | 6月底归母权益，不能作清算价值 |",
+      "line_number": 124,
+      "fetched_value": 2.6218637942109564,
+      "fetched_source": "中期官方归母权益、近端官方股本与固定汇率，Decimal复算"
+    },
+    {
+      "id": 39,
+      "label": "中性 · 五年后股价（港元）",
+      "reported_value": 602.2,
+      "unit": "",
+      "raw_text": "| 中性 | +6% | 15 | 602.20 | +56.33% | 394.01 |",
+      "line_number": 137,
+      "fetched_value": 602.20150992,
+      "fetched_source": "模型假设，financial_rigor与Decimal均复算；只验证算术，非预测事实"
+    }
+  ],
+  "additional_material_checks": [
+    {
+      "id": 1001,
+      "label": "当前收市价",
+      "reported_value": 385.2,
+      "unit": "HKD",
+      "fetched_value": 385.2,
+      "fetched_source": "https://stockanalysis.com/quote/hkg/0700/history/；10/27 16:08",
+      "fetched_value2": 385.2,
+      "fetched_source2": "https://m.etnet.com.hk/www/eng/stocks/realtime/quote_ci_ratio.php?code=700；10/27 16:38"
+    },
+    {
+      "id": 1002,
+      "label": "中性折现现值",
+      "reported_value": 394.01,
+      "unit": "HKD",
+      "fetched_value": 394.01092816561214,
+      "fetched_source": "终值与五期股息逐期折现；两套算术复算，非独立估值证明"
+    },
+    {
+      "id": 1003,
+      "label": "腾讯腰斩的组合损失",
+      "reported_value": 9.1,
+      "unit": "%",
+      "fetched_value": 9.1,
+      "fetched_source": "用户自报18.2%乘50%；非持仓账户审计"
+    },
+    {
+      "id": 1004,
+      "label": "2025资本开支强度",
+      "reported_value": 10.53,
+      "unit": "%",
+      "fetched_value": 10.534927091674803,
+      "fetched_source": "2025年报：资本开支79198百万元/收入751766百万元"
+    },
+    {
+      "id": 1005,
+      "label": "Q2实际自由现金流",
+      "reported_value": -138,
+      "unit": "亿人民币",
+      "fetched_value": -138,
+      "fetched_source": "2026Q2官方业绩：-13.8B",
+      "fetched_value2": -138,
+      "fetched_source2": "IT之家8月12日公告报道，仅渠道复核"
+    }
+  ],
+  "publication_status": "LIMITED_RESEARCH_ONLY",
+  "caution": "数值与算术吻合不代表全部双独立来源；个人资金期限和风险承受能力未提供；不宣称发布级准出"
+}

@@ -1,0 +1,200 @@
+{
+  "report": "reports/腾讯/腾讯-thesis-tracker-20261105.md",
+  "sha256": "a6caa706f8b65af8109e00ec7329624a8b004de989b8f000545c86c07ced9f6b",
+  "seed": 42,
+  "ratio": 0.15,
+  "extracted_count": 43,
+  "sample": [
+    {
+      "id": 2,
+      "label": "Non-IFRS归母净利润年增速维持10%—15%+ · 本次核验依据",
+      "reported_value": 684.15,
+      "unit": "亿元",
+      "raw_text": "| Non-IFRS归母净利润年增速维持10%—15%+ | 边际弱化 | 次季684.15亿元，同比约+8.51%，公司四舍五入为+9%；上半年约+10% | 边际弱化，全年尚不能定案 |",
+      "line_number": 26
+    },
+    {
+      "id": 8,
+      "label": "Prosus年度卖出超过腾讯总股本3% · 依据及限制",
+      "reported_value": 7.0,
+      "unit": "",
+      "raw_text": "| Prosus年度卖出超过腾讯总股本3% | 未决 | [Prosus官方安排][7]明确持续小额出售腾讯为其自身回购融资；未重建自然年度完整出售股数、期间及固定分母，持股比例变化也不能直接替代卖出股数 |",
+      "line_number": 46
+    },
+    {
+      "id": 9,
+      "label": "单季毛利率低于48% · 依据及限制",
+      "reported_value": 57.83,
+      "unit": "%",
+      "raw_text": "| 单季毛利率低于48% | 未触发，截至中报 | 次季57.83%，高于阈值 |",
+      "line_number": 48
+    },
+    {
+      "id": 16,
+      "label": "Non-IFRS归母利润 · 加今年上半年",
+      "reported_value": 136320.0,
+      "unit": "",
+      "raw_text": "| Non-IFRS归母利润 | 259626 | 124381 | 136320 | 271565 |",
+      "line_number": 75
+    },
+    {
+      "id": 15,
+      "label": "Non-IFRS归母利润 · 减去年上半年",
+      "reported_value": 124381.0,
+      "unit": "",
+      "raw_text": "| Non-IFRS归母利润 | 259626 | 124381 | 136320 | 271565 |",
+      "line_number": 75
+    },
+    {
+      "id": 18,
+      "label": "股价，港元 · 原论文研究锚点",
+      "reported_value": 496.0,
+      "unit": "",
+      "raw_text": "| 股价，港元 | 496.00 | 419.00 | 401.60 |",
+      "line_number": 81
+    },
+    {
+      "id": 41,
+      "label": "谨慎上沿 · 参考价值，港元",
+      "reported_value": 526.68,
+      "unit": "",
+      "raw_text": "| 谨慎上沿 | 每股盈利不变，给15倍 | 526.68 |",
+      "line_number": 99
+    }
+  ],
+  "excluded": [
+    {
+      "id": 8,
+      "label": "Prosus年度卖出超过腾讯总股本3% · 依据及限制",
+      "reported_value": 7.0,
+      "unit": "",
+      "raw_text": "| Prosus年度卖出超过腾讯总股本3% | 未决 | [Prosus官方安排][7]明确持续小额出售腾讯为其自身回购融资；未重建自然年度完整出售股数、期间及固定分母，持股比例变化也不能直接替代卖出股数 |",
+      "line_number": 46,
+      "reason": "引用编号[7]被误提取，不计通过"
+    }
+  ],
+  "checks": [
+    {
+      "id": 2,
+      "label": "Non-IFRS归母净利润年增速维持10%—15%+ · 本次核验依据",
+      "reported_value": 684.15,
+      "unit": "亿元",
+      "raw_text": "| Non-IFRS归母净利润年增速维持10%—15%+ | 边际弱化 | 次季684.15亿元，同比约+8.51%，公司四舍五入为+9%；上半年约+10% | 边际弱化，全年尚不能定案 |",
+      "line_number": 26,
+      "fetched_value": 684.15,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/Tencent-Announces-2026-Second-Quarter-Results.pdf",
+      "fetched_value2": 684.15,
+      "fetched_source2": "https://global.hk01.com/财经快讯/60379212/腾讯次季经调整盈利多赚9-胜预期-收入升11"
+    },
+    {
+      "id": 9,
+      "label": "单季毛利率低于48% · 依据及限制",
+      "reported_value": 57.83,
+      "unit": "%",
+      "raw_text": "| 单季毛利率低于48% | 未触发，截至中报 | 次季57.83%，高于阈值 |",
+      "line_number": 48,
+      "fetched_value": 57.83284908562639,
+      "fetched_source": "中报118433/204785*100；独立计算",
+      "fetched_value2": null,
+      "fetched_source2": ""
+    },
+    {
+      "id": 16,
+      "label": "Non-IFRS归母利润 · 加今年上半年",
+      "reported_value": 136320.0,
+      "unit": "",
+      "raw_text": "| Non-IFRS归母利润 | 259626 | 124381 | 136320 | 271565 |",
+      "line_number": 75,
+      "fetched_value": 136320,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+      "fetched_value2": 136320,
+      "fetched_source2": "https://global.hk01.com/财经快讯/60379212/腾讯次季经调整盈利多赚9-胜预期-收入升11；单位换算"
+    },
+    {
+      "id": 15,
+      "label": "Non-IFRS归母利润 · 减去年上半年",
+      "reported_value": 124381.0,
+      "unit": "",
+      "raw_text": "| Non-IFRS归母利润 | 259626 | 124381 | 136320 | 271565 |",
+      "line_number": 75,
+      "fetched_value": 124381,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+      "fetched_value2": null,
+      "fetched_source2": ""
+    },
+    {
+      "id": 18,
+      "label": "股价，港元 · 原论文研究锚点",
+      "reported_value": 496.0,
+      "unit": "",
+      "raw_text": "| 股价，港元 | 496.00 | 419.00 | 401.60 |",
+      "line_number": 81,
+      "fetched_value": 496,
+      "fetched_source": "腾讯-thesis.md历史锚点转录，非用户成本",
+      "fetched_value2": null,
+      "fetched_source2": ""
+    },
+    {
+      "id": 41,
+      "label": "谨慎上沿 · 参考价值，港元",
+      "reported_value": 526.68,
+      "unit": "",
+      "raw_text": "| 谨慎上沿 | 每股盈利不变，给15倍 | 526.68 |",
+      "line_number": 99,
+      "fetched_value": 526.6831806423513,
+      "fetched_source": "Decimal独立复算，15倍为分析假设",
+      "fetched_value2": null,
+      "fetched_source2": ""
+    },
+    {
+      "id": 101,
+      "label": "11月4日收盘价",
+      "reported_value": 401.6,
+      "fetched_value": 401.6,
+      "fetched_source": "https://stockanalysis.com/quote/hkg/0700/history/",
+      "fetched_value2": 401.6,
+      "fetched_source2": "https://www.investing.com/equities/tencent-holdings-hk-historical-data",
+      "unit": ""
+    },
+    {
+      "id": 102,
+      "label": "IFRS TTM利润百万元",
+      "reported_value": 235508,
+      "fetched_value": 235508,
+      "fetched_source": "中报及历史年度记录桥接",
+      "fetched_value2": 235508,
+      "fetched_source2": "https://stockanalysis.com/quote/hkg/0700/financials/",
+      "unit": ""
+    },
+    {
+      "id": 103,
+      "label": "代理股本",
+      "reported_value": 9092644829,
+      "fetched_value": 9092644829,
+      "fetched_source": "https://www.tencent.com/wp-content/uploads/2026/10/e_Next-Day-Disclosure-Return_20261015.pdf",
+      "fetched_value2": null,
+      "fetched_source2": "",
+      "unit": ""
+    },
+    {
+      "id": 104,
+      "label": "上半年现金回报率",
+      "reported_value": 46.84,
+      "fetched_value": 46.83978873239437,
+      "fetched_source": "中报原表及Decimal独立复算",
+      "fetched_value2": null,
+      "fetched_source2": "",
+      "unit": ""
+    }
+  ],
+  "numeric_verdict": {
+    "verdict": "PASS",
+    "pass_count": 10,
+    "warn_count": 0,
+    "fail_count": 0,
+    "total": 10,
+    "fail_items": [],
+    "warn_items": []
+  },
+  "publication_status": "研究记录；风险和来源缺口未闭环"
+}
